@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename Java project &apos;SplitIterator&apos; to &apos;Spliteterator&apos;&#x0D;&#x0A;- Original element: &apos;SplitIterator&apos;&#x0D;&#x0A;- Renamed element: &apos;SplitIterator&apos;&#x0D;&#x0A;- Update references to refactored element" description="Rename Java project &apos;SplitIterator&apos;" flags="7" id="org.eclipse.jdt.ui.rename.java.project" input="=SplitIterator" name="Spliteterator" references="true" stamp="1664910620032" version="1.0"/>
+</session>

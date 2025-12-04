@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy package &apos;in.sajid.java9&apos; to &apos;Java9_interface/src&apos;&#x0D;&#x0A;- Original project: &apos;Java8Stream&apos;&#x0D;&#x0A;- Destination element: &apos;Java9_interface/src&apos;&#x0D;&#x0A;- Original element: &apos;Java8Stream/src/in.sajid.java9&apos;" description="Copy package" destination="=Java9_interface/src" element1="/src&lt;in.sajid.java9" flags="589830" fragments="1" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyPackages" stamp="1754290600628" version="1.0"/>
+</session>

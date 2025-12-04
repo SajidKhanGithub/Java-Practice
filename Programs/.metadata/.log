@@ -1,0 +1,2676 @@
+!SESSION 2025-11-11 10:58:22.784 -----------------------------------------------
+eclipse.buildId=4.12.0.202109130635
+java.version=16.0.2
+java.vendor=Oracle Corporation
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_IN
+Framework arguments:  -product org.springframework.boot.ide.branding.sts4
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.springframework.boot.ide.branding.sts4
+
+This is a continuation of log file E:\JavaPractice\workspace\Programs\.metadata\.bak_0.log
+Created Time: 2025-11-11 10:59:45.725
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.726
+!MESSAGE buffering callback sts4.classpath.KeziQire AshokITJava8 false 2
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.726
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.728
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.728
+!MESSAGE buffering callback sts4.classpath.KeziQire AshokITStream false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.729
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.730
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.731
+!MESSAGE buffering callback sts4.classpath.KeziQire CodeDecode false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.731
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.732
+!MESSAGE classpath=2 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.732
+!MESSAGE buffering callback sts4.classpath.KeziQire CodeSnippet false 2
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.732
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.733
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.734
+!MESSAGE buffering callback sts4.classpath.KeziQire CollectorsUseCases false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.734
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.735
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.736
+!MESSAGE buffering callback sts4.classpath.KeziQire CoreJavaTopics false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.736
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.737
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.738
+!MESSAGE buffering callback sts4.classpath.KeziQire DebuggingPractice false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.739
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.739
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.740
+!MESSAGE buffering callback sts4.classpath.KeziQire DrunkenEngineer false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.741
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.741
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.742
+!MESSAGE buffering callback sts4.classpath.KeziQire DuplicateIntegerPrint false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.743
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.743
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.744
+!MESSAGE buffering callback sts4.classpath.KeziQire FindDuplicates false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.745
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.745
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.746
+!MESSAGE buffering callback sts4.classpath.KeziQire Immutable-UseCases false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.747
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.747
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.748
+!MESSAGE buffering callback sts4.classpath.KeziQire InterviewPrograms false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.749
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.750
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.750
+!MESSAGE buffering callback sts4.classpath.KeziQire Java8Stream false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.751
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.752
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.753
+!MESSAGE buffering callback sts4.classpath.KeziQire Java8UseCases false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.753
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.754
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.755
+!MESSAGE buffering callback sts4.classpath.KeziQire JavaCoffee false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.755
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.756
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.757
+!MESSAGE buffering callback sts4.classpath.KeziQire JavaConceptOfTheDay false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.758
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.759
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.760
+!MESSAGE buffering callback sts4.classpath.KeziQire JavaTeschie false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.761
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.762
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.763
+!MESSAGE buffering callback sts4.classpath.KeziQire NemadRoshanGithub false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.763
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.764
+!MESSAGE classpath=2 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.764
+!MESSAGE buffering callback sts4.classpath.KeziQire NotePrograms false 2
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.765
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.766
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.767
+!MESSAGE buffering callback sts4.classpath.KeziQire TelegramPrograms false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.767
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.768
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.769
+!MESSAGE buffering callback sts4.classpath.KeziQire technoUpdate false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:45.770
+!MESSAGE executing callback sts4.classpath.KeziQire 22 batched events
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 10:59:46.880
+!MESSAGE executing callback sts4.classpath.KeziQire SUCCESS [done]
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:00:23.851
+!MESSAGE ClasspathListenerHandler removeClasspathListener sts4.classpath.KeziQire
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:00:23.852
+!MESSAGE unsubscribing from classpath changes: sts4.classpath.KeziQire
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:00:23.852
+!MESSAGE subsribers = {}
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:00:23.852
+!MESSAGE ClasspathListenerHandler removeClasspathListener sts4.classpath.KeziQire => OK
+
+!ENTRY org.eclipse.ui 2 2 2025-11-11 11:00:46.413
+!MESSAGE Invalid property category path: org.springframework.ide.eclipse.beans.ui.properties.ProjectPropertyPage (bundle: org.springframework.ide.eclipse.xml.namespaces, propertyPage: org.springframework.ide.eclipse.beans.ui.namespaces.projectPropertyPage)
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:16.836
+!MESSAGE Entering DelegatingStreamConnectionProvider()
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:16.837
+!MESSAGE DelegatingStreamConnectionProvider classloader = org.eclipse.osgi.internal.loader.EquinoxClassLoader@32164925[org.springframework.tooling.boot.ls:1.28.0.202109130547(id=562)]
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:16.837
+!MESSAGE SpringBootLanguageServer exists!
+
+!ENTRY org.eclipse.lsp4e 4 0 2025-11-11 11:01:18.809
+!MESSAGE 
+!STACK 0
+java.util.concurrent.TimeoutException
+	at java.base/java.util.concurrent.CompletableFuture.timedGet(CompletableFuture.java:1956)
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2091)
+	at org.eclipse.lsp4e.LanguageServerWrapper.supportsWorkspaceFolderCapability(LanguageServerWrapper.java:556)
+	at org.eclipse.lsp4e.LanguageServerWrapper.canOperate(LanguageServerWrapper.java:545)
+	at org.eclipse.lsp4e.LanguageServerWrapper.canOperate(LanguageServerWrapper.java:884)
+	at org.eclipse.lsp4e.LanguageServiceAccessor.lambda$6(LanguageServiceAccessor.java:361)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:178)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.HashMap$KeySpliterator.forEachRemaining(HashMap.java:1694)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:484)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:474)
+	at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:913)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682)
+	at org.eclipse.lsp4e.LanguageServiceAccessor.getLSWrappers(LanguageServiceAccessor.java:362)
+	at org.eclipse.lsp4e.LanguageServiceAccessor.getLanguageServers(LanguageServiceAccessor.java:588)
+	at org.eclipse.lsp4e.operations.codelens.CodeLensProvider.provideCodeMinings(CodeLensProvider.java:41)
+	at org.eclipse.lsp4e.operations.codelens.CodeLensProvider.provideCodeMinings(CodeLensProvider.java:73)
+	at org.eclipse.jface.internal.text.codemining.CodeMiningManager.lambda$2(CodeMiningManager.java:189)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:948)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:484)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:474)
+	at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:913)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682)
+	at org.eclipse.jface.internal.text.codemining.CodeMiningManager.getCodeMinings(CodeMiningManager.java:195)
+	at org.eclipse.jface.internal.text.codemining.CodeMiningManager.updateCodeMinings(CodeMiningManager.java:140)
+	at org.eclipse.jface.internal.text.codemining.CodeMiningManager.run(CodeMiningManager.java:129)
+	at org.eclipse.jface.text.source.SourceViewer.updateCodeMinings(SourceViewer.java:1313)
+	at org.eclipse.jface.text.source.SourceViewer.ensureCodeMiningManagerInstalled(SourceViewer.java:1301)
+	at org.eclipse.jface.text.source.SourceViewer.setCodeMiningAnnotationPainter(SourceViewer.java:1320)
+	at org.eclipse.ui.texteditor.SourceViewerDecorationSupport.showAnnotations(SourceViewerDecorationSupport.java:830)
+	at org.eclipse.ui.texteditor.SourceViewerDecorationSupport.updateTextDecorations(SourceViewerDecorationSupport.java:301)
+	at org.eclipse.ui.texteditor.SourceViewerDecorationSupport.install(SourceViewerDecorationSupport.java:269)
+	at org.eclipse.ui.texteditor.AbstractDecoratedTextEditor.createPartControl(AbstractDecoratedTextEditor.java:456)
+	at org.eclipse.jdt.internal.ui.javaeditor.JavaEditor.createPartControl(JavaEditor.java:3093)
+	at org.eclipse.jdt.internal.ui.javaeditor.CompilationUnitEditor.createPartControl(CompilationUnitEditor.java:1521)
+	at org.eclipse.ui.internal.e4.compatibility.CompatibilityPart.createPartControl(CompatibilityPart.java:158)
+	at org.eclipse.ui.internal.e4.compatibility.CompatibilityEditor.createPartControl(CompatibilityEditor.java:96)
+	at org.eclipse.ui.internal.e4.compatibility.CompatibilityPart.create(CompatibilityPart.java:365)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:78)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:567)
+	at org.eclipse.e4.core.internal.di.MethodRequestor.execute(MethodRequestor.java:58)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.processAnnotated(InjectorImpl.java:995)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.processAnnotated(InjectorImpl.java:960)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.internalInject(InjectorImpl.java:140)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.internalMake(InjectorImpl.java:403)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.make(InjectorImpl.java:330)
+	at org.eclipse.e4.core.contexts.ContextInjectionFactory.make(ContextInjectionFactory.java:202)
+	at org.eclipse.e4.ui.internal.workbench.ReflectionContributionFactory.createFromBundle(ReflectionContributionFactory.java:91)
+	at org.eclipse.e4.ui.internal.workbench.ReflectionContributionFactory.doCreate(ReflectionContributionFactory.java:60)
+	at org.eclipse.e4.ui.internal.workbench.ReflectionContributionFactory.create(ReflectionContributionFactory.java:42)
+	at org.eclipse.e4.ui.workbench.renderers.swt.ContributedPartRenderer.createWidget(ContributedPartRenderer.java:132)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.createWidget(PartRenderingEngine.java:994)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.safeCreateGui(PartRenderingEngine.java:658)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.safeCreateGui(PartRenderingEngine.java:762)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$2.run(PartRenderingEngine.java:727)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:45)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.createGui(PartRenderingEngine.java:711)
+	at org.eclipse.e4.ui.internal.workbench.PartServiceImpl.lambda$0(PartServiceImpl.java:104)
+	at org.eclipse.e4.ui.services.internal.events.UIEventHandler.lambda$0(UIEventHandler.java:38)
+	at org.eclipse.swt.widgets.Synchronizer.syncExec(Synchronizer.java:236)
+	at org.eclipse.ui.internal.UISynchronizer.syncExec(UISynchronizer.java:133)
+	at org.eclipse.swt.widgets.Display.syncExec(Display.java:4770)
+	at org.eclipse.e4.ui.workbench.swt.DisplayUISynchronize.syncExec(DisplayUISynchronize.java:34)
+	at org.eclipse.e4.ui.services.internal.events.UIEventHandler.handleEvent(UIEventHandler.java:38)
+	at org.eclipse.equinox.internal.event.EventHandlerWrapper.handleEvent(EventHandlerWrapper.java:205)
+	at org.eclipse.equinox.internal.event.EventHandlerTracker.dispatchEvent(EventHandlerTracker.java:203)
+	at org.eclipse.equinox.internal.event.EventHandlerTracker.dispatchEvent(EventHandlerTracker.java:1)
+	at org.eclipse.osgi.framework.eventmgr.EventManager.dispatchEvent(EventManager.java:228)
+	at org.eclipse.osgi.framework.eventmgr.ListenerQueue.dispatchEventSynchronous(ListenerQueue.java:151)
+	at org.eclipse.equinox.internal.event.EventAdminImpl.dispatchEvent(EventAdminImpl.java:133)
+	at org.eclipse.equinox.internal.event.EventAdminImpl.sendEvent(EventAdminImpl.java:75)
+	at org.eclipse.equinox.internal.event.EventComponent.sendEvent(EventComponent.java:44)
+	at org.eclipse.e4.ui.services.internal.events.EventBroker.send(EventBroker.java:55)
+	at org.eclipse.e4.ui.internal.workbench.UIEventPublisher.notifyChanged(UIEventPublisher.java:63)
+	at org.eclipse.emf.common.notify.impl.BasicNotifierImpl.eNotify(BasicNotifierImpl.java:424)
+	at org.eclipse.e4.ui.model.application.ui.impl.ElementContainerImpl.setSelectedElementGen(ElementContainerImpl.java:170)
+	at org.eclipse.e4.ui.model.application.ui.impl.ElementContainerImpl.setSelectedElement(ElementContainerImpl.java:188)
+	at org.eclipse.e4.ui.internal.workbench.ModelServiceImpl.showElementInWindow(ModelServiceImpl.java:660)
+	at org.eclipse.e4.ui.internal.workbench.ModelServiceImpl.bringToTop(ModelServiceImpl.java:624)
+	at org.eclipse.e4.ui.internal.workbench.PartServiceImpl.delegateBringToTop(PartServiceImpl.java:786)
+	at org.eclipse.e4.ui.internal.workbench.PartServiceImpl.bringToTop(PartServiceImpl.java:400)
+	at org.eclipse.e4.ui.internal.workbench.PartServiceImpl.showPart(PartServiceImpl.java:1260)
+	at org.eclipse.ui.internal.WorkbenchPage.busyOpenEditor(WorkbenchPage.java:3195)
+	at org.eclipse.ui.internal.WorkbenchPage.lambda$9(WorkbenchPage.java:3100)
+	at org.eclipse.swt.custom.BusyIndicator.showWhile(BusyIndicator.java:74)
+	at org.eclipse.ui.internal.WorkbenchPage.openEditor(WorkbenchPage.java:3098)
+	at org.eclipse.ui.internal.WorkbenchPage.openEditor(WorkbenchPage.java:3068)
+	at org.eclipse.ui.internal.WorkbenchPage.openEditor(WorkbenchPage.java:3059)
+	at org.eclipse.ui.ide.IDE.openEditor(IDE.java:569)
+	at org.eclipse.ui.ide.IDE.openEditor(IDE.java:524)
+	at org.eclipse.jdt.internal.ui.wizards.NewElementWizard.lambda$0(NewElementWizard.java:71)
+	at org.eclipse.swt.widgets.RunnableLock.run(RunnableLock.java:40)
+	at org.eclipse.swt.widgets.Synchronizer.runAsyncMessages(Synchronizer.java:185)
+	at org.eclipse.swt.widgets.Display.runAsyncMessages(Display.java:4029)
+	at org.eclipse.swt.widgets.Display.readAndDispatch(Display.java:3629)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$5.run(PartRenderingEngine.java:1150)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:338)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.run(PartRenderingEngine.java:1041)
+	at org.eclipse.e4.ui.internal.workbench.E4Workbench.createAndRunUI(E4Workbench.java:155)
+	at org.eclipse.ui.internal.Workbench.lambda$3(Workbench.java:644)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:338)
+	at org.eclipse.ui.internal.Workbench.createAndRunWorkbench(Workbench.java:551)
+	at org.eclipse.ui.PlatformUI.createAndRunWorkbench(PlatformUI.java:156)
+	at org.eclipse.ui.internal.ide.application.IDEApplication.start(IDEApplication.java:152)
+	at org.eclipse.equinox.internal.app.EclipseAppHandle.run(EclipseAppHandle.java:203)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.runApplication(EclipseAppLauncher.java:136)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.start(EclipseAppLauncher.java:104)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:401)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:255)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:78)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:567)
+	at org.eclipse.equinox.launcher.Main.invokeFramework(Main.java:659)
+	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:596)
+	at org.eclipse.equinox.launcher.Main.run(Main.java:1467)
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.303
+!MESSAGE Boot LS startup time from start to initialized: 2464ms
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.463
+!MESSAGE ClasspathListenerHandler addClasspathListener sts4.classpath.KTWcCcALisBatched = true
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.464
+!MESSAGE Setting up ClasspathListenerManager
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.464
+!MESSAGE Scheduling initial event for all projects ...
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.466
+!MESSAGE Scheduling initial event for all projects DONE
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.467
+!MESSAGE ClasspathListenerHandler addClasspathListener sts4.classpath.KTWcCcAL => OK
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.469
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.470
+!MESSAGE classpath=2 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.470
+!MESSAGE buffering callback sts4.classpath.KTWcCcAL CodeSnippet false 2
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.471
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.473
+!MESSAGE classpath=2 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.474
+!MESSAGE buffering callback sts4.classpath.KTWcCcAL AshokITJava8 false 2
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.474
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.476
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.477
+!MESSAGE buffering callback sts4.classpath.KTWcCcAL AshokITStream false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.477
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.478
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.481
+!MESSAGE buffering callback sts4.classpath.KTWcCcAL CodeDecode false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.481
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.482
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.484
+!MESSAGE buffering callback sts4.classpath.KTWcCcAL CodingInterview false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.485
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.487
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.488
+!MESSAGE buffering callback sts4.classpath.KTWcCcAL CollectorsUseCases false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.489
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.491
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.492
+!MESSAGE buffering callback sts4.classpath.KTWcCcAL CoreJavaTopics false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.493
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.495
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.497
+!MESSAGE buffering callback sts4.classpath.KTWcCcAL DebuggingPractice false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.498
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.500
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.502
+!MESSAGE buffering callback sts4.classpath.KTWcCcAL DrunkenEngineer false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.503
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.504
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.507
+!MESSAGE buffering callback sts4.classpath.KTWcCcAL DuplicateIntegerPrint false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.507
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.508
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.511
+!MESSAGE buffering callback sts4.classpath.KTWcCcAL FindDuplicates false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.512
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.514
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.516
+!MESSAGE buffering callback sts4.classpath.KTWcCcAL Immutable-UseCases false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.517
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.518
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.520
+!MESSAGE buffering callback sts4.classpath.KTWcCcAL InterviewPrograms false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.521
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.523
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.525
+!MESSAGE buffering callback sts4.classpath.KTWcCcAL Java8Stream false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.525
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.527
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.528
+!MESSAGE buffering callback sts4.classpath.KTWcCcAL Java8UseCases false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.530
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.531
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.533
+!MESSAGE buffering callback sts4.classpath.KTWcCcAL JavaCoffee false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.534
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.536
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.538
+!MESSAGE buffering callback sts4.classpath.KTWcCcAL JavaConceptOfTheDay false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.539
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.540
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.542
+!MESSAGE buffering callback sts4.classpath.KTWcCcAL JavaTeschie false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.543
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.545
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.547
+!MESSAGE buffering callback sts4.classpath.KTWcCcAL NemadRoshanGithub false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.548
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.549
+!MESSAGE classpath=2 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.550
+!MESSAGE buffering callback sts4.classpath.KTWcCcAL NotePrograms false 2
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.550
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.552
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.554
+!MESSAGE buffering callback sts4.classpath.KTWcCcAL TelegramPrograms false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.555
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.557
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.559
+!MESSAGE buffering callback sts4.classpath.KTWcCcAL technoUpdate false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:19.559
+!MESSAGE executing callback sts4.classpath.KTWcCcAL 22 batched events
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 11:01:20.389
+!MESSAGE executing callback sts4.classpath.KTWcCcAL SUCCESS [done]
+
+!ENTRY org.eclipse.jdt.ui 2 0 2025-11-11 11:07:19.447
+!MESSAGE The 'org.eclipse.jdt.ui.JavaAllCompletionProposalComputer' proposal computer from the 'org.eclipse.jdt.ui' plug-in did not complete normally. The extension has thrown a runtime exception.
+!STACK 0
+java.lang.NullPointerException: Cannot invoke "org.eclipse.jdt.internal.compiler.lookup.TypeBinding.kind()" because "receiverType" is null
+	at org.eclipse.jdt.internal.compiler.lookup.Scope.getMethod(Scope.java:3021)
+	at org.eclipse.jdt.internal.compiler.ast.MessageSend.findMethodBinding(MessageSend.java:1014)
+	at org.eclipse.jdt.internal.compiler.ast.MessageSend.resolveType(MessageSend.java:835)
+	at org.eclipse.jdt.internal.compiler.ast.Expression.resolve(Expression.java:1113)
+	at org.eclipse.jdt.internal.compiler.ast.AbstractMethodDeclaration.resolveStatements(AbstractMethodDeclaration.java:661)
+	at org.eclipse.jdt.internal.compiler.ast.MethodDeclaration.resolveStatements(MethodDeclaration.java:362)
+	at org.eclipse.jdt.internal.compiler.ast.AbstractMethodDeclaration.resolve(AbstractMethodDeclaration.java:570)
+	at org.eclipse.jdt.internal.compiler.ast.TypeDeclaration.resolve(TypeDeclaration.java:1503)
+	at org.eclipse.jdt.internal.compiler.ast.TypeDeclaration.resolve(TypeDeclaration.java:1628)
+	at org.eclipse.jdt.internal.compiler.ast.CompilationUnitDeclaration.resolve(CompilationUnitDeclaration.java:667)
+	at org.eclipse.jdt.internal.codeassist.CompletionEngine.complete(CompletionEngine.java:2289)
+	at org.eclipse.jdt.internal.core.Openable.codeComplete(Openable.java:136)
+	at org.eclipse.jdt.internal.core.CompilationUnit.codeComplete(CompilationUnit.java:367)
+	at org.eclipse.jdt.internal.core.CompilationUnit.codeComplete(CompilationUnit.java:357)
+	at org.eclipse.jdt.internal.ui.text.java.JavaCompletionProposalComputer.internalComputeCompletionProposals(JavaCompletionProposalComputer.java:256)
+	at org.eclipse.jdt.internal.ui.text.java.JavaCompletionProposalComputer.computeCompletionProposals(JavaCompletionProposalComputer.java:218)
+	at org.eclipse.jdt.internal.ui.text.java.JavaTypeCompletionProposalComputer.computeCompletionProposals(JavaTypeCompletionProposalComputer.java:65)
+	at org.eclipse.jdt.internal.ui.text.java.CompletionProposalComputerDescriptor.computeCompletionProposals(CompletionProposalComputerDescriptor.java:348)
+	at org.eclipse.jdt.internal.ui.text.java.CompletionProposalCategory.computeCompletionProposals(CompletionProposalCategory.java:340)
+	at org.eclipse.jdt.internal.ui.text.java.ContentAssistProcessor.collectProposals(ContentAssistProcessor.java:333)
+	at org.eclipse.jdt.internal.ui.text.java.ContentAssistProcessor.computeCompletionProposals(ContentAssistProcessor.java:289)
+	at org.eclipse.jface.text.contentassist.AsyncCompletionProposalPopup.lambda$10(AsyncCompletionProposalPopup.java:352)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:45)
+	at org.eclipse.jface.text.contentassist.AsyncCompletionProposalPopup.lambda$9(AsyncCompletionProposalPopup.java:351)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1764)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1756)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:295)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1016)
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1665)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1598)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:183)
+
+!ENTRY org.eclipse.jdt.ui 2 0 2025-11-11 11:07:48.234
+!MESSAGE The 'org.eclipse.jdt.ui.JavaAllCompletionProposalComputer' proposal computer from the 'org.eclipse.jdt.ui' plug-in did not complete normally. The extension has thrown a runtime exception.
+!STACK 0
+java.lang.NullPointerException: Cannot invoke "org.eclipse.jdt.internal.compiler.lookup.TypeBinding.kind()" because "receiverType" is null
+	at org.eclipse.jdt.internal.compiler.lookup.Scope.getMethod(Scope.java:3021)
+	at org.eclipse.jdt.internal.compiler.ast.MessageSend.findMethodBinding(MessageSend.java:1014)
+	at org.eclipse.jdt.internal.compiler.ast.MessageSend.resolveType(MessageSend.java:835)
+	at org.eclipse.jdt.internal.compiler.ast.Expression.resolve(Expression.java:1113)
+	at org.eclipse.jdt.internal.compiler.ast.AbstractMethodDeclaration.resolveStatements(AbstractMethodDeclaration.java:661)
+	at org.eclipse.jdt.internal.compiler.ast.MethodDeclaration.resolveStatements(MethodDeclaration.java:362)
+	at org.eclipse.jdt.internal.compiler.ast.AbstractMethodDeclaration.resolve(AbstractMethodDeclaration.java:570)
+	at org.eclipse.jdt.internal.compiler.ast.TypeDeclaration.resolve(TypeDeclaration.java:1503)
+	at org.eclipse.jdt.internal.compiler.ast.TypeDeclaration.resolve(TypeDeclaration.java:1628)
+	at org.eclipse.jdt.internal.compiler.ast.CompilationUnitDeclaration.resolve(CompilationUnitDeclaration.java:667)
+	at org.eclipse.jdt.internal.codeassist.CompletionEngine.complete(CompletionEngine.java:2289)
+	at org.eclipse.jdt.internal.core.Openable.codeComplete(Openable.java:136)
+	at org.eclipse.jdt.internal.core.CompilationUnit.codeComplete(CompilationUnit.java:367)
+	at org.eclipse.jdt.internal.core.CompilationUnit.codeComplete(CompilationUnit.java:357)
+	at org.eclipse.jdt.internal.ui.text.java.JavaCompletionProposalComputer.internalComputeCompletionProposals(JavaCompletionProposalComputer.java:256)
+	at org.eclipse.jdt.internal.ui.text.java.JavaCompletionProposalComputer.computeCompletionProposals(JavaCompletionProposalComputer.java:218)
+	at org.eclipse.jdt.internal.ui.text.java.JavaTypeCompletionProposalComputer.computeCompletionProposals(JavaTypeCompletionProposalComputer.java:65)
+	at org.eclipse.jdt.internal.ui.text.java.CompletionProposalComputerDescriptor.computeCompletionProposals(CompletionProposalComputerDescriptor.java:348)
+	at org.eclipse.jdt.internal.ui.text.java.CompletionProposalCategory.computeCompletionProposals(CompletionProposalCategory.java:340)
+	at org.eclipse.jdt.internal.ui.text.java.ContentAssistProcessor.collectProposals(ContentAssistProcessor.java:333)
+	at org.eclipse.jdt.internal.ui.text.java.ContentAssistProcessor.computeCompletionProposals(ContentAssistProcessor.java:289)
+	at org.eclipse.jface.text.contentassist.AsyncCompletionProposalPopup.lambda$10(AsyncCompletionProposalPopup.java:352)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:45)
+	at org.eclipse.jface.text.contentassist.AsyncCompletionProposalPopup.lambda$9(AsyncCompletionProposalPopup.java:351)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1764)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1756)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:295)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1016)
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1665)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1598)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:183)
+
+!ENTRY org.eclipse.jdt.ui 2 0 2025-11-11 11:08:36.792
+!MESSAGE The 'org.eclipse.jdt.ui.JavaAllCompletionProposalComputer' proposal computer from the 'org.eclipse.jdt.ui' plug-in did not complete normally. The extension has thrown a runtime exception.
+!STACK 0
+java.lang.NullPointerException: Cannot invoke "org.eclipse.jdt.internal.compiler.lookup.TypeBinding.kind()" because "receiverType" is null
+	at org.eclipse.jdt.internal.compiler.lookup.Scope.getMethod(Scope.java:3021)
+	at org.eclipse.jdt.internal.compiler.ast.MessageSend.findMethodBinding(MessageSend.java:1014)
+	at org.eclipse.jdt.internal.compiler.ast.MessageSend.resolveType(MessageSend.java:835)
+	at org.eclipse.jdt.internal.compiler.ast.Expression.resolve(Expression.java:1113)
+	at org.eclipse.jdt.internal.compiler.ast.AbstractMethodDeclaration.resolveStatements(AbstractMethodDeclaration.java:661)
+	at org.eclipse.jdt.internal.compiler.ast.MethodDeclaration.resolveStatements(MethodDeclaration.java:362)
+	at org.eclipse.jdt.internal.compiler.ast.AbstractMethodDeclaration.resolve(AbstractMethodDeclaration.java:570)
+	at org.eclipse.jdt.internal.compiler.ast.TypeDeclaration.resolve(TypeDeclaration.java:1503)
+	at org.eclipse.jdt.internal.compiler.ast.TypeDeclaration.resolve(TypeDeclaration.java:1628)
+	at org.eclipse.jdt.internal.compiler.ast.CompilationUnitDeclaration.resolve(CompilationUnitDeclaration.java:667)
+	at org.eclipse.jdt.internal.codeassist.CompletionEngine.complete(CompletionEngine.java:2289)
+	at org.eclipse.jdt.internal.core.Openable.codeComplete(Openable.java:136)
+	at org.eclipse.jdt.internal.core.CompilationUnit.codeComplete(CompilationUnit.java:367)
+	at org.eclipse.jdt.internal.core.CompilationUnit.codeComplete(CompilationUnit.java:357)
+	at org.eclipse.jdt.internal.ui.text.java.JavaCompletionProposalComputer.internalComputeCompletionProposals(JavaCompletionProposalComputer.java:256)
+	at org.eclipse.jdt.internal.ui.text.java.JavaCompletionProposalComputer.computeCompletionProposals(JavaCompletionProposalComputer.java:218)
+	at org.eclipse.jdt.internal.ui.text.java.JavaTypeCompletionProposalComputer.computeCompletionProposals(JavaTypeCompletionProposalComputer.java:65)
+	at org.eclipse.jdt.internal.ui.text.java.CompletionProposalComputerDescriptor.computeCompletionProposals(CompletionProposalComputerDescriptor.java:348)
+	at org.eclipse.jdt.internal.ui.text.java.CompletionProposalCategory.computeCompletionProposals(CompletionProposalCategory.java:340)
+	at org.eclipse.jdt.internal.ui.text.java.ContentAssistProcessor.collectProposals(ContentAssistProcessor.java:333)
+	at org.eclipse.jdt.internal.ui.text.java.ContentAssistProcessor.computeCompletionProposals(ContentAssistProcessor.java:289)
+	at org.eclipse.jface.text.contentassist.AsyncCompletionProposalPopup.lambda$10(AsyncCompletionProposalPopup.java:352)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:45)
+	at org.eclipse.jface.text.contentassist.AsyncCompletionProposalPopup.lambda$9(AsyncCompletionProposalPopup.java:351)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1764)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1756)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:295)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1016)
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1665)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1598)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:183)
+
+!ENTRY org.eclipse.jdt.ui 2 0 2025-11-11 11:09:00.714
+!MESSAGE The 'org.eclipse.jdt.ui.JavaAllCompletionProposalComputer' proposal computer from the 'org.eclipse.jdt.ui' plug-in did not complete normally. The extension has thrown a runtime exception.
+!STACK 0
+java.lang.NullPointerException: Cannot invoke "org.eclipse.jdt.internal.compiler.lookup.TypeBinding.kind()" because "receiverType" is null
+	at org.eclipse.jdt.internal.compiler.lookup.Scope.getMethod(Scope.java:3021)
+	at org.eclipse.jdt.internal.compiler.ast.MessageSend.findMethodBinding(MessageSend.java:1014)
+	at org.eclipse.jdt.internal.compiler.ast.MessageSend.resolveType(MessageSend.java:835)
+	at org.eclipse.jdt.internal.compiler.ast.Expression.resolve(Expression.java:1113)
+	at org.eclipse.jdt.internal.compiler.ast.AbstractMethodDeclaration.resolveStatements(AbstractMethodDeclaration.java:661)
+	at org.eclipse.jdt.internal.compiler.ast.MethodDeclaration.resolveStatements(MethodDeclaration.java:362)
+	at org.eclipse.jdt.internal.compiler.ast.AbstractMethodDeclaration.resolve(AbstractMethodDeclaration.java:570)
+	at org.eclipse.jdt.internal.compiler.ast.TypeDeclaration.resolve(TypeDeclaration.java:1503)
+	at org.eclipse.jdt.internal.compiler.ast.TypeDeclaration.resolve(TypeDeclaration.java:1628)
+	at org.eclipse.jdt.internal.compiler.ast.CompilationUnitDeclaration.resolve(CompilationUnitDeclaration.java:667)
+	at org.eclipse.jdt.internal.codeassist.CompletionEngine.complete(CompletionEngine.java:2289)
+	at org.eclipse.jdt.internal.core.Openable.codeComplete(Openable.java:136)
+	at org.eclipse.jdt.internal.core.CompilationUnit.codeComplete(CompilationUnit.java:367)
+	at org.eclipse.jdt.internal.core.CompilationUnit.codeComplete(CompilationUnit.java:357)
+	at org.eclipse.jdt.internal.ui.text.java.JavaCompletionProposalComputer.internalComputeCompletionProposals(JavaCompletionProposalComputer.java:256)
+	at org.eclipse.jdt.internal.ui.text.java.JavaCompletionProposalComputer.computeCompletionProposals(JavaCompletionProposalComputer.java:218)
+	at org.eclipse.jdt.internal.ui.text.java.JavaTypeCompletionProposalComputer.computeCompletionProposals(JavaTypeCompletionProposalComputer.java:65)
+	at org.eclipse.jdt.internal.ui.text.java.CompletionProposalComputerDescriptor.computeCompletionProposals(CompletionProposalComputerDescriptor.java:348)
+	at org.eclipse.jdt.internal.ui.text.java.CompletionProposalCategory.computeCompletionProposals(CompletionProposalCategory.java:340)
+	at org.eclipse.jdt.internal.ui.text.java.ContentAssistProcessor.collectProposals(ContentAssistProcessor.java:333)
+	at org.eclipse.jdt.internal.ui.text.java.ContentAssistProcessor.computeCompletionProposals(ContentAssistProcessor.java:289)
+	at org.eclipse.jface.text.contentassist.AsyncCompletionProposalPopup.lambda$10(AsyncCompletionProposalPopup.java:352)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:45)
+	at org.eclipse.jface.text.contentassist.AsyncCompletionProposalPopup.lambda$9(AsyncCompletionProposalPopup.java:351)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1764)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1756)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:295)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1016)
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1665)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1598)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:183)
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 12:53:03.314
+!MESSAGE ClasspathListenerHandler removeClasspathListener sts4.classpath.KTWcCcAL
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 12:53:03.342
+!MESSAGE unsubscribing from classpath changes: sts4.classpath.KTWcCcAL
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 12:53:03.342
+!MESSAGE subsribers = {}
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-11 12:53:03.343
+!MESSAGE ClasspathListenerHandler removeClasspathListener sts4.classpath.KTWcCcAL => OK
+!SESSION 2025-11-26 20:41:01.487 -----------------------------------------------
+eclipse.buildId=4.12.0.202109130635
+java.version=16.0.2
+java.vendor=Oracle Corporation
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_IN
+Framework arguments:  -product org.springframework.boot.ide.branding.sts4
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.springframework.boot.ide.branding.sts4
+
+!ENTRY org.eclipse.jface 2 0 2025-11-26 20:41:39.625
+!MESSAGE Keybinding conflicts occurred.  They may interfere with normal accelerator operation.
+!SUBENTRY 1 org.eclipse.jface 2 0 2025-11-26 20:41:39.625
+!MESSAGE A conflict occurred for CTRL+SHIFT+T:
+Binding(CTRL+SHIFT+T,
+	ParameterizedCommand(Command(org.eclipse.jdt.ui.navigate.open.type,Open Type,
+		Open a type in a Java editor,
+		Category(org.eclipse.ui.category.navigate,Navigate,null,true),
+		org.eclipse.ui.internal.WorkbenchHandlerServiceHandler@5bb3dee7,
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.ui.contexts.window,,,system)
+Binding(CTRL+SHIFT+T,
+	ParameterizedCommand(Command(org.eclipse.lsp4e.symbolinworkspace,Go to Symbol in Workspace,
+		,
+		Category(org.eclipse.lsp4e.category,Language Servers,null,true),
+		org.eclipse.ui.internal.WorkbenchHandlerServiceHandler@284f25e6,
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.ui.contexts.window,,,system)
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:41:55.193
+!MESSAGE Entering DelegatingStreamConnectionProvider()
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:41:55.193
+!MESSAGE DelegatingStreamConnectionProvider classloader = org.eclipse.osgi.internal.loader.EquinoxClassLoader@3d6d9f23[org.springframework.tooling.boot.ls:1.28.0.202109130547(id=562)]
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:41:55.224
+!MESSAGE SpringBootLanguageServer exists!
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:41:56.062
+!MESSAGE Instantiating ReusableClasspathListenerHandler
+
+!ENTRY org.eclipse.egit.ui 2 0 2025-11-26 20:41:58.396
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\hp'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:08.261
+!MESSAGE Boot LS startup time from start to initialized: 12971ms
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.030
+!MESSAGE ClasspathListenerHandler addClasspathListener sts4.classpath.zdikmMANisBatched = true
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.059
+!MESSAGE Setting up ClasspathListenerManager
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.061
+!MESSAGE Scheduling initial event for all projects ...
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.062
+!MESSAGE Scheduling initial event for all projects DONE
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.063
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.063
+!MESSAGE ClasspathListenerHandler addClasspathListener sts4.classpath.zdikmMAN => OK
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.068
+!MESSAGE classpath=2 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.068
+!MESSAGE buffering callback sts4.classpath.zdikmMAN CodeSnippet false 2
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.069
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.070
+!MESSAGE classpath=2 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.070
+!MESSAGE buffering callback sts4.classpath.zdikmMAN AshokITJava8 false 2
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.070
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.072
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.073
+!MESSAGE buffering callback sts4.classpath.zdikmMAN AshokITStream false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.073
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.074
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.075
+!MESSAGE buffering callback sts4.classpath.zdikmMAN CodeDecode false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.075
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.076
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.077
+!MESSAGE buffering callback sts4.classpath.zdikmMAN CodingInterview false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.078
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.079
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.081
+!MESSAGE buffering callback sts4.classpath.zdikmMAN CollectorsUseCases false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.082
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.083
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.085
+!MESSAGE buffering callback sts4.classpath.zdikmMAN CoreJavaTopics false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.086
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.087
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.088
+!MESSAGE buffering callback sts4.classpath.zdikmMAN DebuggingPractice false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.089
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.090
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.091
+!MESSAGE buffering callback sts4.classpath.zdikmMAN DrunkenEngineer false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.092
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.093
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.094
+!MESSAGE buffering callback sts4.classpath.zdikmMAN DuplicateIntegerPrint false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.095
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.096
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.097
+!MESSAGE buffering callback sts4.classpath.zdikmMAN FindDuplicates false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.098
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.098
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.099
+!MESSAGE buffering callback sts4.classpath.zdikmMAN Immutable-UseCases false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.100
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.101
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.102
+!MESSAGE buffering callback sts4.classpath.zdikmMAN InterviewPrograms false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.103
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.104
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.105
+!MESSAGE buffering callback sts4.classpath.zdikmMAN Java8Stream false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.106
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.107
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.108
+!MESSAGE buffering callback sts4.classpath.zdikmMAN Java8UseCases false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.108
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.110
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.112
+!MESSAGE buffering callback sts4.classpath.zdikmMAN JavaCoffee false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.113
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.114
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.116
+!MESSAGE buffering callback sts4.classpath.zdikmMAN JavaConceptOfTheDay false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.117
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.118
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.119
+!MESSAGE buffering callback sts4.classpath.zdikmMAN JavaTeschie false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.120
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.121
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.122
+!MESSAGE buffering callback sts4.classpath.zdikmMAN NemadRoshanGithub false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.122
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.123
+!MESSAGE classpath=2 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.123
+!MESSAGE buffering callback sts4.classpath.zdikmMAN NotePrograms false 2
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.124
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.125
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.126
+!MESSAGE buffering callback sts4.classpath.zdikmMAN TelegramPrograms false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.127
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.129
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.130
+!MESSAGE buffering callback sts4.classpath.zdikmMAN technoUpdate false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:10.131
+!MESSAGE executing callback sts4.classpath.zdikmMAN 22 batched events
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:11.220
+!MESSAGE executing callback sts4.classpath.zdikmMAN SUCCESS [done]
+
+!ENTRY org.eclipse.ui 2 2 2025-11-26 20:42:34.767
+!MESSAGE Invalid property category path: org.springframework.ide.eclipse.beans.ui.properties.ProjectPropertyPage (bundle: org.springframework.ide.eclipse.xml.namespaces, propertyPage: org.springframework.ide.eclipse.beans.ui.namespaces.projectPropertyPage)
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:41.463
+!MESSAGE ClasspathListenerHandler removeClasspathListener sts4.classpath.zdikmMAN
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:41.464
+!MESSAGE unsubscribing from classpath changes: sts4.classpath.zdikmMAN
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:41.465
+!MESSAGE subsribers = {}
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:42:41.465
+!MESSAGE ClasspathListenerHandler removeClasspathListener sts4.classpath.zdikmMAN => OK
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:04.775
+!MESSAGE Entering DelegatingStreamConnectionProvider()
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:04.776
+!MESSAGE DelegatingStreamConnectionProvider classloader = org.eclipse.osgi.internal.loader.EquinoxClassLoader@3d6d9f23[org.springframework.tooling.boot.ls:1.28.0.202109130547(id=562)]
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:04.777
+!MESSAGE SpringBootLanguageServer exists!
+
+!ENTRY org.eclipse.lsp4e 4 0 2025-11-26 20:45:06.277
+!MESSAGE 
+!STACK 0
+java.util.concurrent.TimeoutException
+	at java.base/java.util.concurrent.CompletableFuture.timedGet(CompletableFuture.java:1956)
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2091)
+	at org.eclipse.lsp4e.LanguageServerWrapper.supportsWorkspaceFolderCapability(LanguageServerWrapper.java:556)
+	at org.eclipse.lsp4e.LanguageServerWrapper.canOperate(LanguageServerWrapper.java:545)
+	at org.eclipse.lsp4e.LanguageServerWrapper.canOperate(LanguageServerWrapper.java:884)
+	at org.eclipse.lsp4e.LanguageServiceAccessor.lambda$6(LanguageServiceAccessor.java:361)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:178)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.HashMap$KeySpliterator.forEachRemaining(HashMap.java:1694)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:484)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:474)
+	at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:913)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682)
+	at org.eclipse.lsp4e.LanguageServiceAccessor.getLSWrappers(LanguageServiceAccessor.java:362)
+	at org.eclipse.lsp4e.LanguageServiceAccessor.getLanguageServers(LanguageServiceAccessor.java:588)
+	at org.eclipse.lsp4e.operations.codelens.CodeLensProvider.provideCodeMinings(CodeLensProvider.java:41)
+	at org.eclipse.lsp4e.operations.codelens.CodeLensProvider.provideCodeMinings(CodeLensProvider.java:73)
+	at org.eclipse.jface.internal.text.codemining.CodeMiningManager.lambda$2(CodeMiningManager.java:189)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:948)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:484)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:474)
+	at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:913)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682)
+	at org.eclipse.jface.internal.text.codemining.CodeMiningManager.getCodeMinings(CodeMiningManager.java:195)
+	at org.eclipse.jface.internal.text.codemining.CodeMiningManager.updateCodeMinings(CodeMiningManager.java:140)
+	at org.eclipse.jface.internal.text.codemining.CodeMiningManager.run(CodeMiningManager.java:129)
+	at org.eclipse.jface.text.source.SourceViewer.updateCodeMinings(SourceViewer.java:1313)
+	at org.eclipse.jface.text.source.SourceViewer.ensureCodeMiningManagerInstalled(SourceViewer.java:1301)
+	at org.eclipse.jface.text.source.SourceViewer.setCodeMiningAnnotationPainter(SourceViewer.java:1320)
+	at org.eclipse.ui.texteditor.SourceViewerDecorationSupport.showAnnotations(SourceViewerDecorationSupport.java:830)
+	at org.eclipse.ui.texteditor.SourceViewerDecorationSupport.updateTextDecorations(SourceViewerDecorationSupport.java:301)
+	at org.eclipse.ui.texteditor.SourceViewerDecorationSupport.install(SourceViewerDecorationSupport.java:269)
+	at org.eclipse.ui.texteditor.AbstractDecoratedTextEditor.createPartControl(AbstractDecoratedTextEditor.java:456)
+	at org.eclipse.jdt.internal.ui.javaeditor.JavaEditor.createPartControl(JavaEditor.java:3093)
+	at org.eclipse.jdt.internal.ui.javaeditor.CompilationUnitEditor.createPartControl(CompilationUnitEditor.java:1521)
+	at org.eclipse.ui.internal.e4.compatibility.CompatibilityPart.createPartControl(CompatibilityPart.java:158)
+	at org.eclipse.ui.internal.e4.compatibility.CompatibilityEditor.createPartControl(CompatibilityEditor.java:96)
+	at org.eclipse.ui.internal.e4.compatibility.CompatibilityPart.create(CompatibilityPart.java:365)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:78)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:567)
+	at org.eclipse.e4.core.internal.di.MethodRequestor.execute(MethodRequestor.java:58)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.processAnnotated(InjectorImpl.java:995)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.processAnnotated(InjectorImpl.java:960)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.internalInject(InjectorImpl.java:140)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.internalMake(InjectorImpl.java:403)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.make(InjectorImpl.java:330)
+	at org.eclipse.e4.core.contexts.ContextInjectionFactory.make(ContextInjectionFactory.java:202)
+	at org.eclipse.e4.ui.internal.workbench.ReflectionContributionFactory.createFromBundle(ReflectionContributionFactory.java:91)
+	at org.eclipse.e4.ui.internal.workbench.ReflectionContributionFactory.doCreate(ReflectionContributionFactory.java:60)
+	at org.eclipse.e4.ui.internal.workbench.ReflectionContributionFactory.create(ReflectionContributionFactory.java:42)
+	at org.eclipse.e4.ui.workbench.renderers.swt.ContributedPartRenderer.createWidget(ContributedPartRenderer.java:132)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.createWidget(PartRenderingEngine.java:994)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.safeCreateGui(PartRenderingEngine.java:658)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.safeCreateGui(PartRenderingEngine.java:762)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$2.run(PartRenderingEngine.java:727)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:45)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.createGui(PartRenderingEngine.java:711)
+	at org.eclipse.e4.ui.internal.workbench.PartServiceImpl.lambda$0(PartServiceImpl.java:104)
+	at org.eclipse.e4.ui.services.internal.events.UIEventHandler.lambda$0(UIEventHandler.java:38)
+	at org.eclipse.swt.widgets.Synchronizer.syncExec(Synchronizer.java:236)
+	at org.eclipse.ui.internal.UISynchronizer.syncExec(UISynchronizer.java:133)
+	at org.eclipse.swt.widgets.Display.syncExec(Display.java:4770)
+	at org.eclipse.e4.ui.workbench.swt.DisplayUISynchronize.syncExec(DisplayUISynchronize.java:34)
+	at org.eclipse.e4.ui.services.internal.events.UIEventHandler.handleEvent(UIEventHandler.java:38)
+	at org.eclipse.equinox.internal.event.EventHandlerWrapper.handleEvent(EventHandlerWrapper.java:205)
+	at org.eclipse.equinox.internal.event.EventHandlerTracker.dispatchEvent(EventHandlerTracker.java:203)
+	at org.eclipse.equinox.internal.event.EventHandlerTracker.dispatchEvent(EventHandlerTracker.java:1)
+	at org.eclipse.osgi.framework.eventmgr.EventManager.dispatchEvent(EventManager.java:228)
+	at org.eclipse.osgi.framework.eventmgr.ListenerQueue.dispatchEventSynchronous(ListenerQueue.java:151)
+	at org.eclipse.equinox.internal.event.EventAdminImpl.dispatchEvent(EventAdminImpl.java:133)
+	at org.eclipse.equinox.internal.event.EventAdminImpl.sendEvent(EventAdminImpl.java:75)
+	at org.eclipse.equinox.internal.event.EventComponent.sendEvent(EventComponent.java:44)
+	at org.eclipse.e4.ui.services.internal.events.EventBroker.send(EventBroker.java:55)
+	at org.eclipse.e4.ui.internal.workbench.UIEventPublisher.notifyChanged(UIEventPublisher.java:63)
+	at org.eclipse.emf.common.notify.impl.BasicNotifierImpl.eNotify(BasicNotifierImpl.java:424)
+	at org.eclipse.e4.ui.model.application.ui.impl.ElementContainerImpl.setSelectedElementGen(ElementContainerImpl.java:170)
+	at org.eclipse.e4.ui.model.application.ui.impl.ElementContainerImpl.setSelectedElement(ElementContainerImpl.java:188)
+	at org.eclipse.e4.ui.internal.workbench.ModelServiceImpl.showElementInWindow(ModelServiceImpl.java:660)
+	at org.eclipse.e4.ui.internal.workbench.ModelServiceImpl.bringToTop(ModelServiceImpl.java:624)
+	at org.eclipse.e4.ui.internal.workbench.PartServiceImpl.delegateBringToTop(PartServiceImpl.java:786)
+	at org.eclipse.e4.ui.internal.workbench.PartServiceImpl.bringToTop(PartServiceImpl.java:400)
+	at org.eclipse.e4.ui.internal.workbench.PartServiceImpl.showPart(PartServiceImpl.java:1260)
+	at org.eclipse.ui.internal.WorkbenchPage.busyOpenEditor(WorkbenchPage.java:3195)
+	at org.eclipse.ui.internal.WorkbenchPage.lambda$9(WorkbenchPage.java:3100)
+	at org.eclipse.swt.custom.BusyIndicator.showWhile(BusyIndicator.java:74)
+	at org.eclipse.ui.internal.WorkbenchPage.openEditor(WorkbenchPage.java:3098)
+	at org.eclipse.ui.internal.WorkbenchPage.openEditor(WorkbenchPage.java:3068)
+	at org.eclipse.ui.internal.WorkbenchPage.openEditor(WorkbenchPage.java:3059)
+	at org.eclipse.ui.ide.IDE.openEditor(IDE.java:569)
+	at org.eclipse.ui.ide.IDE.openEditor(IDE.java:524)
+	at org.eclipse.jdt.internal.ui.wizards.NewElementWizard.lambda$0(NewElementWizard.java:71)
+	at org.eclipse.swt.widgets.RunnableLock.run(RunnableLock.java:40)
+	at org.eclipse.swt.widgets.Synchronizer.runAsyncMessages(Synchronizer.java:185)
+	at org.eclipse.swt.widgets.Display.runAsyncMessages(Display.java:4029)
+	at org.eclipse.swt.widgets.Display.readAndDispatch(Display.java:3629)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$5.run(PartRenderingEngine.java:1150)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:338)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.run(PartRenderingEngine.java:1041)
+	at org.eclipse.e4.ui.internal.workbench.E4Workbench.createAndRunUI(E4Workbench.java:155)
+	at org.eclipse.ui.internal.Workbench.lambda$3(Workbench.java:644)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:338)
+	at org.eclipse.ui.internal.Workbench.createAndRunWorkbench(Workbench.java:551)
+	at org.eclipse.ui.PlatformUI.createAndRunWorkbench(PlatformUI.java:156)
+	at org.eclipse.ui.internal.ide.application.IDEApplication.start(IDEApplication.java:152)
+	at org.eclipse.equinox.internal.app.EclipseAppHandle.run(EclipseAppHandle.java:203)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.runApplication(EclipseAppLauncher.java:136)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.start(EclipseAppLauncher.java:104)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:401)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:255)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:78)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:567)
+	at org.eclipse.equinox.launcher.Main.invokeFramework(Main.java:659)
+	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:596)
+	at org.eclipse.equinox.launcher.Main.run(Main.java:1467)
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.078
+!MESSAGE Boot LS startup time from start to initialized: 2300ms
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.194
+!MESSAGE ClasspathListenerHandler addClasspathListener sts4.classpath.dDojaVKTisBatched = true
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.194
+!MESSAGE Setting up ClasspathListenerManager
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.195
+!MESSAGE Scheduling initial event for all projects ...
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.196
+!MESSAGE Scheduling initial event for all projects DONE
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.197
+!MESSAGE ClasspathListenerHandler addClasspathListener sts4.classpath.dDojaVKT => OK
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.197
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.199
+!MESSAGE classpath=2 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.200
+!MESSAGE buffering callback sts4.classpath.dDojaVKT Scenario_based_problem false 2
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.200
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.201
+!MESSAGE classpath=2 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.202
+!MESSAGE buffering callback sts4.classpath.dDojaVKT AshokITJava8 false 2
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.203
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.205
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.207
+!MESSAGE buffering callback sts4.classpath.dDojaVKT AshokITStream false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.208
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.209
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.210
+!MESSAGE buffering callback sts4.classpath.dDojaVKT CodeDecode false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.211
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.213
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.214
+!MESSAGE buffering callback sts4.classpath.dDojaVKT CodingInterview false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.215
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.217
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.218
+!MESSAGE buffering callback sts4.classpath.dDojaVKT CollectorsUseCases false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.218
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.220
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.221
+!MESSAGE buffering callback sts4.classpath.dDojaVKT CoreJavaTopics false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.222
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.223
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.223
+!MESSAGE buffering callback sts4.classpath.dDojaVKT DebuggingPractice false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.224
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.225
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.227
+!MESSAGE buffering callback sts4.classpath.dDojaVKT DrunkenEngineer false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.228
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.230
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.231
+!MESSAGE buffering callback sts4.classpath.dDojaVKT DuplicateIntegerPrint false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.232
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.234
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.235
+!MESSAGE buffering callback sts4.classpath.dDojaVKT FindDuplicates false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.236
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.237
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.239
+!MESSAGE buffering callback sts4.classpath.dDojaVKT Immutable-UseCases false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.240
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.241
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.243
+!MESSAGE buffering callback sts4.classpath.dDojaVKT InterviewPrograms false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.244
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.245
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.247
+!MESSAGE buffering callback sts4.classpath.dDojaVKT Java8Stream false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.248
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.249
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.251
+!MESSAGE buffering callback sts4.classpath.dDojaVKT Java8UseCases false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.252
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.253
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.254
+!MESSAGE buffering callback sts4.classpath.dDojaVKT JavaCoffee false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.254
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.256
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.257
+!MESSAGE buffering callback sts4.classpath.dDojaVKT JavaConceptOfTheDay false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.258
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.260
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.261
+!MESSAGE buffering callback sts4.classpath.dDojaVKT JavaTeschie false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.262
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.263
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.264
+!MESSAGE buffering callback sts4.classpath.dDojaVKT NemadRoshanGithub false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.265
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.267
+!MESSAGE classpath=2 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.268
+!MESSAGE buffering callback sts4.classpath.dDojaVKT NotePrograms false 2
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.268
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.270
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.271
+!MESSAGE buffering callback sts4.classpath.dDojaVKT TelegramPrograms false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.272
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.273
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.275
+!MESSAGE buffering callback sts4.classpath.dDojaVKT technoUpdate false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.275
+!MESSAGE executing callback sts4.classpath.dDojaVKT 22 batched events
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:45:07.872
+!MESSAGE executing callback sts4.classpath.dDojaVKT SUCCESS [done]
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:51:24.788
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:51:24.789
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:51:24.791
+!MESSAGE buffering callback sts4.classpath.dDojaVKT Scenario_based_problem false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:51:24.791
+!MESSAGE executing callback sts4.classpath.dDojaVKT 1 batched events
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:51:24.804
+!MESSAGE executing callback sts4.classpath.dDojaVKT SUCCESS [done]
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:58:10.496
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:58:10.497
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:58:10.501
+!MESSAGE buffering callback sts4.classpath.dDojaVKT AshokITJava8 false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:58:10.509
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:58:10.510
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:58:10.511
+!MESSAGE buffering callback sts4.classpath.dDojaVKT NotePrograms false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:58:10.512
+!MESSAGE executing callback sts4.classpath.dDojaVKT 2 batched events
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:58:10.537
+!MESSAGE executing callback sts4.classpath.dDojaVKT SUCCESS [done]
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:58:21.652
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:58:21.653
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:58:21.654
+!MESSAGE buffering callback sts4.classpath.dDojaVKT Scenario_based_problem false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:58:21.655
+!MESSAGE executing callback sts4.classpath.dDojaVKT 1 batched events
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 20:58:21.661
+!MESSAGE executing callback sts4.classpath.dDojaVKT SUCCESS [done]
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:00:57.428
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:00:57.430
+!MESSAGE classpath=2 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:00:57.433
+!MESSAGE buffering callback sts4.classpath.dDojaVKT AshokITJava8 false 2
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:00:57.434
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:00:57.435
+!MESSAGE classpath=2 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:00:57.435
+!MESSAGE buffering callback sts4.classpath.dDojaVKT NotePrograms false 2
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:00:57.436
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:00:57.437
+!MESSAGE classpath=2 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:00:57.437
+!MESSAGE buffering callback sts4.classpath.dDojaVKT Scenario_based_problem false 2
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:00:57.437
+!MESSAGE executing callback sts4.classpath.dDojaVKT 3 batched events
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:00:57.450
+!MESSAGE executing callback sts4.classpath.dDojaVKT SUCCESS [done]
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:01:04.103
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:01:04.104
+!MESSAGE classpath=2 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:01:04.104
+!MESSAGE buffering callback sts4.classpath.dDojaVKT Scenario_based_problem false 2
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:01:04.104
+!MESSAGE executing callback sts4.classpath.dDojaVKT 1 batched events
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:01:04.112
+!MESSAGE executing callback sts4.classpath.dDojaVKT SUCCESS [done]
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:03:02.742
+!MESSAGE ClasspathListenerHandler removeClasspathListener sts4.classpath.dDojaVKT
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:03:02.743
+!MESSAGE unsubscribing from classpath changes: sts4.classpath.dDojaVKT
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:03:02.743
+!MESSAGE subsribers = {}
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:03:02.743
+!MESSAGE ClasspathListenerHandler removeClasspathListener sts4.classpath.dDojaVKT => OK
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:30.242
+!MESSAGE Entering DelegatingStreamConnectionProvider()
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:30.243
+!MESSAGE DelegatingStreamConnectionProvider classloader = org.eclipse.osgi.internal.loader.EquinoxClassLoader@3d6d9f23[org.springframework.tooling.boot.ls:1.28.0.202109130547(id=562)]
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:30.243
+!MESSAGE SpringBootLanguageServer exists!
+
+!ENTRY org.eclipse.lsp4e 4 0 2025-11-26 21:04:31.243
+!MESSAGE 
+!STACK 0
+java.util.concurrent.TimeoutException
+	at java.base/java.util.concurrent.CompletableFuture.timedGet(CompletableFuture.java:1956)
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2091)
+	at org.eclipse.lsp4e.LanguageServerWrapper.supportsWorkspaceFolderCapability(LanguageServerWrapper.java:556)
+	at org.eclipse.lsp4e.LanguageServerWrapper.canOperate(LanguageServerWrapper.java:545)
+	at org.eclipse.lsp4e.LanguageServerWrapper.canOperate(LanguageServerWrapper.java:884)
+	at org.eclipse.lsp4e.LanguageServiceAccessor.lambda$6(LanguageServiceAccessor.java:361)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:178)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.HashMap$KeySpliterator.forEachRemaining(HashMap.java:1694)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:484)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:474)
+	at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:913)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682)
+	at org.eclipse.lsp4e.LanguageServiceAccessor.getLSWrappers(LanguageServiceAccessor.java:362)
+	at org.eclipse.lsp4e.LanguageServiceAccessor.getLanguageServers(LanguageServiceAccessor.java:588)
+	at org.eclipse.lsp4e.operations.color.DocumentColorProvider.provideCodeMinings(DocumentColorProvider.java:60)
+	at org.eclipse.lsp4e.operations.color.DocumentColorProvider.provideCodeMinings(DocumentColorProvider.java:88)
+	at org.eclipse.jface.internal.text.codemining.CodeMiningManager.lambda$2(CodeMiningManager.java:189)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:948)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:484)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:474)
+	at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:913)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682)
+	at org.eclipse.jface.internal.text.codemining.CodeMiningManager.getCodeMinings(CodeMiningManager.java:195)
+	at org.eclipse.jface.internal.text.codemining.CodeMiningManager.updateCodeMinings(CodeMiningManager.java:140)
+	at org.eclipse.jface.internal.text.codemining.CodeMiningManager.run(CodeMiningManager.java:129)
+	at org.eclipse.jface.text.source.SourceViewer.updateCodeMinings(SourceViewer.java:1313)
+	at org.eclipse.jface.text.source.SourceViewer.ensureCodeMiningManagerInstalled(SourceViewer.java:1301)
+	at org.eclipse.jface.text.source.SourceViewer.setCodeMiningAnnotationPainter(SourceViewer.java:1320)
+	at org.eclipse.ui.texteditor.SourceViewerDecorationSupport.showAnnotations(SourceViewerDecorationSupport.java:830)
+	at org.eclipse.ui.texteditor.SourceViewerDecorationSupport.updateTextDecorations(SourceViewerDecorationSupport.java:301)
+	at org.eclipse.ui.texteditor.SourceViewerDecorationSupport.install(SourceViewerDecorationSupport.java:269)
+	at org.eclipse.ui.texteditor.AbstractDecoratedTextEditor.createPartControl(AbstractDecoratedTextEditor.java:456)
+	at org.eclipse.jdt.internal.ui.javaeditor.JavaEditor.createPartControl(JavaEditor.java:3093)
+	at org.eclipse.jdt.internal.ui.javaeditor.CompilationUnitEditor.createPartControl(CompilationUnitEditor.java:1521)
+	at org.eclipse.ui.internal.e4.compatibility.CompatibilityPart.createPartControl(CompatibilityPart.java:158)
+	at org.eclipse.ui.internal.e4.compatibility.CompatibilityEditor.createPartControl(CompatibilityEditor.java:96)
+	at org.eclipse.ui.internal.e4.compatibility.CompatibilityPart.create(CompatibilityPart.java:365)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:78)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:567)
+	at org.eclipse.e4.core.internal.di.MethodRequestor.execute(MethodRequestor.java:58)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.processAnnotated(InjectorImpl.java:995)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.processAnnotated(InjectorImpl.java:960)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.internalInject(InjectorImpl.java:140)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.internalMake(InjectorImpl.java:403)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.make(InjectorImpl.java:330)
+	at org.eclipse.e4.core.contexts.ContextInjectionFactory.make(ContextInjectionFactory.java:202)
+	at org.eclipse.e4.ui.internal.workbench.ReflectionContributionFactory.createFromBundle(ReflectionContributionFactory.java:91)
+	at org.eclipse.e4.ui.internal.workbench.ReflectionContributionFactory.doCreate(ReflectionContributionFactory.java:60)
+	at org.eclipse.e4.ui.internal.workbench.ReflectionContributionFactory.create(ReflectionContributionFactory.java:42)
+	at org.eclipse.e4.ui.workbench.renderers.swt.ContributedPartRenderer.createWidget(ContributedPartRenderer.java:132)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.createWidget(PartRenderingEngine.java:994)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.safeCreateGui(PartRenderingEngine.java:658)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.safeCreateGui(PartRenderingEngine.java:762)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$2.run(PartRenderingEngine.java:727)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:45)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.createGui(PartRenderingEngine.java:711)
+	at org.eclipse.e4.ui.internal.workbench.PartServiceImpl.lambda$0(PartServiceImpl.java:104)
+	at org.eclipse.e4.ui.services.internal.events.UIEventHandler.lambda$0(UIEventHandler.java:38)
+	at org.eclipse.swt.widgets.Synchronizer.syncExec(Synchronizer.java:236)
+	at org.eclipse.ui.internal.UISynchronizer.syncExec(UISynchronizer.java:133)
+	at org.eclipse.swt.widgets.Display.syncExec(Display.java:4770)
+	at org.eclipse.e4.ui.workbench.swt.DisplayUISynchronize.syncExec(DisplayUISynchronize.java:34)
+	at org.eclipse.e4.ui.services.internal.events.UIEventHandler.handleEvent(UIEventHandler.java:38)
+	at org.eclipse.equinox.internal.event.EventHandlerWrapper.handleEvent(EventHandlerWrapper.java:205)
+	at org.eclipse.equinox.internal.event.EventHandlerTracker.dispatchEvent(EventHandlerTracker.java:203)
+	at org.eclipse.equinox.internal.event.EventHandlerTracker.dispatchEvent(EventHandlerTracker.java:1)
+	at org.eclipse.osgi.framework.eventmgr.EventManager.dispatchEvent(EventManager.java:228)
+	at org.eclipse.osgi.framework.eventmgr.ListenerQueue.dispatchEventSynchronous(ListenerQueue.java:151)
+	at org.eclipse.equinox.internal.event.EventAdminImpl.dispatchEvent(EventAdminImpl.java:133)
+	at org.eclipse.equinox.internal.event.EventAdminImpl.sendEvent(EventAdminImpl.java:75)
+	at org.eclipse.equinox.internal.event.EventComponent.sendEvent(EventComponent.java:44)
+	at org.eclipse.e4.ui.services.internal.events.EventBroker.send(EventBroker.java:55)
+	at org.eclipse.e4.ui.internal.workbench.UIEventPublisher.notifyChanged(UIEventPublisher.java:63)
+	at org.eclipse.emf.common.notify.impl.BasicNotifierImpl.eNotify(BasicNotifierImpl.java:424)
+	at org.eclipse.e4.ui.model.application.ui.impl.ElementContainerImpl.setSelectedElementGen(ElementContainerImpl.java:170)
+	at org.eclipse.e4.ui.model.application.ui.impl.ElementContainerImpl.setSelectedElement(ElementContainerImpl.java:188)
+	at org.eclipse.e4.ui.internal.workbench.ModelServiceImpl.showElementInWindow(ModelServiceImpl.java:660)
+	at org.eclipse.e4.ui.internal.workbench.ModelServiceImpl.bringToTop(ModelServiceImpl.java:624)
+	at org.eclipse.e4.ui.internal.workbench.PartServiceImpl.delegateBringToTop(PartServiceImpl.java:786)
+	at org.eclipse.e4.ui.internal.workbench.PartServiceImpl.bringToTop(PartServiceImpl.java:400)
+	at org.eclipse.e4.ui.internal.workbench.PartServiceImpl.showPart(PartServiceImpl.java:1260)
+	at org.eclipse.ui.internal.WorkbenchPage.busyOpenEditor(WorkbenchPage.java:3195)
+	at org.eclipse.ui.internal.WorkbenchPage.lambda$9(WorkbenchPage.java:3100)
+	at org.eclipse.swt.custom.BusyIndicator.showWhile(BusyIndicator.java:74)
+	at org.eclipse.ui.internal.WorkbenchPage.openEditor(WorkbenchPage.java:3098)
+	at org.eclipse.ui.internal.WorkbenchPage.openEditor(WorkbenchPage.java:3068)
+	at org.eclipse.ui.internal.WorkbenchPage.openEditor(WorkbenchPage.java:3059)
+	at org.eclipse.ui.ide.IDE.openEditor(IDE.java:569)
+	at org.eclipse.ui.ide.IDE.openEditor(IDE.java:524)
+	at org.eclipse.jdt.internal.ui.wizards.NewElementWizard.lambda$0(NewElementWizard.java:71)
+	at org.eclipse.swt.widgets.RunnableLock.run(RunnableLock.java:40)
+	at org.eclipse.swt.widgets.Synchronizer.runAsyncMessages(Synchronizer.java:185)
+	at org.eclipse.swt.widgets.Display.runAsyncMessages(Display.java:4029)
+	at org.eclipse.swt.widgets.Display.readAndDispatch(Display.java:3629)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$5.run(PartRenderingEngine.java:1150)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:338)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.run(PartRenderingEngine.java:1041)
+	at org.eclipse.e4.ui.internal.workbench.E4Workbench.createAndRunUI(E4Workbench.java:155)
+	at org.eclipse.ui.internal.Workbench.lambda$3(Workbench.java:644)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:338)
+	at org.eclipse.ui.internal.Workbench.createAndRunWorkbench(Workbench.java:551)
+	at org.eclipse.ui.PlatformUI.createAndRunWorkbench(PlatformUI.java:156)
+	at org.eclipse.ui.internal.ide.application.IDEApplication.start(IDEApplication.java:152)
+	at org.eclipse.equinox.internal.app.EclipseAppHandle.run(EclipseAppHandle.java:203)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.runApplication(EclipseAppLauncher.java:136)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.start(EclipseAppLauncher.java:104)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:401)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:255)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:78)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:567)
+	at org.eclipse.equinox.launcher.Main.invokeFramework(Main.java:659)
+	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:596)
+	at org.eclipse.equinox.launcher.Main.run(Main.java:1467)
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:31.918
+!MESSAGE Boot LS startup time from start to initialized: 1675ms
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.023
+!MESSAGE ClasspathListenerHandler addClasspathListener sts4.classpath.pYwkXOXcisBatched = true
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.024
+!MESSAGE Setting up ClasspathListenerManager
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.025
+!MESSAGE Scheduling initial event for all projects ...
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.026
+!MESSAGE Scheduling initial event for all projects DONE
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.026
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.026
+!MESSAGE ClasspathListenerHandler addClasspathListener sts4.classpath.pYwkXOXc => OK
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.027
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.029
+!MESSAGE buffering callback sts4.classpath.pYwkXOXc Scenario_based_problem false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.030
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.031
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.032
+!MESSAGE buffering callback sts4.classpath.pYwkXOXc AshokITJava8 false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.033
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.034
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.035
+!MESSAGE buffering callback sts4.classpath.pYwkXOXc AshokITStream false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.035
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.036
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.037
+!MESSAGE buffering callback sts4.classpath.pYwkXOXc CodeDecode false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.037
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.038
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.040
+!MESSAGE buffering callback sts4.classpath.pYwkXOXc CodingInterview false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.040
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.041
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.042
+!MESSAGE buffering callback sts4.classpath.pYwkXOXc CollectorsUseCases false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.042
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.043
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.044
+!MESSAGE buffering callback sts4.classpath.pYwkXOXc CoreJavaTopics false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.045
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.045
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.046
+!MESSAGE buffering callback sts4.classpath.pYwkXOXc DebuggingPractice false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.046
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.047
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.048
+!MESSAGE buffering callback sts4.classpath.pYwkXOXc DrunkenEngineer false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.048
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.049
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.049
+!MESSAGE buffering callback sts4.classpath.pYwkXOXc DuplicateIntegerPrint false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.050
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.050
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.051
+!MESSAGE buffering callback sts4.classpath.pYwkXOXc FindDuplicates false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.051
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.052
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.053
+!MESSAGE buffering callback sts4.classpath.pYwkXOXc Immutable-UseCases false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.053
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.054
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.056
+!MESSAGE buffering callback sts4.classpath.pYwkXOXc InterviewPrograms false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.056
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.057
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.059
+!MESSAGE buffering callback sts4.classpath.pYwkXOXc Java8Stream false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.059
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.060
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.061
+!MESSAGE buffering callback sts4.classpath.pYwkXOXc Java8UseCases false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.062
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.062
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.063
+!MESSAGE buffering callback sts4.classpath.pYwkXOXc JavaCoffee false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.064
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.064
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.065
+!MESSAGE buffering callback sts4.classpath.pYwkXOXc JavaConceptOfTheDay false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.066
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.066
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.067
+!MESSAGE buffering callback sts4.classpath.pYwkXOXc JavaTeschie false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.068
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.069
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.070
+!MESSAGE buffering callback sts4.classpath.pYwkXOXc NemadRoshanGithub false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.070
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.071
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.072
+!MESSAGE buffering callback sts4.classpath.pYwkXOXc NotePrograms false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.072
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.073
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.074
+!MESSAGE buffering callback sts4.classpath.pYwkXOXc TelegramPrograms false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.074
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.075
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.076
+!MESSAGE buffering callback sts4.classpath.pYwkXOXc technoUpdate false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.076
+!MESSAGE executing callback sts4.classpath.pYwkXOXc 22 batched events
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:04:32.412
+!MESSAGE executing callback sts4.classpath.pYwkXOXc SUCCESS [done]
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:05:03.343
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:05:03.345
+!MESSAGE classpath=2 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:05:03.346
+!MESSAGE buffering callback sts4.classpath.pYwkXOXc Scenario_based_problem false 2
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:05:03.347
+!MESSAGE executing callback sts4.classpath.pYwkXOXc 1 batched events
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:05:03.556
+!MESSAGE executing callback sts4.classpath.pYwkXOXc SUCCESS [done]
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:22:02.865
+!MESSAGE ClasspathListenerHandler removeClasspathListener sts4.classpath.pYwkXOXc
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:22:02.866
+!MESSAGE unsubscribing from classpath changes: sts4.classpath.pYwkXOXc
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:22:02.866
+!MESSAGE subsribers = {}
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-26 21:22:02.866
+!MESSAGE ClasspathListenerHandler removeClasspathListener sts4.classpath.pYwkXOXc => OK
+!SESSION 2025-11-28 18:35:08.180 -----------------------------------------------
+eclipse.buildId=4.12.0.202109130635
+java.version=16.0.2
+java.vendor=Oracle Corporation
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_IN
+Framework arguments:  -product org.springframework.boot.ide.branding.sts4
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.springframework.boot.ide.branding.sts4
+
+!ENTRY org.eclipse.jface 2 0 2025-11-28 18:35:49.974
+!MESSAGE Keybinding conflicts occurred.  They may interfere with normal accelerator operation.
+!SUBENTRY 1 org.eclipse.jface 2 0 2025-11-28 18:35:49.974
+!MESSAGE A conflict occurred for CTRL+SHIFT+T:
+Binding(CTRL+SHIFT+T,
+	ParameterizedCommand(Command(org.eclipse.jdt.ui.navigate.open.type,Open Type,
+		Open a type in a Java editor,
+		Category(org.eclipse.ui.category.navigate,Navigate,null,true),
+		org.eclipse.ui.internal.WorkbenchHandlerServiceHandler@5bb3dee7,
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.ui.contexts.window,,,system)
+Binding(CTRL+SHIFT+T,
+	ParameterizedCommand(Command(org.eclipse.lsp4e.symbolinworkspace,Go to Symbol in Workspace,
+		,
+		Category(org.eclipse.lsp4e.category,Language Servers,null,true),
+		org.eclipse.ui.internal.WorkbenchHandlerServiceHandler@284f25e6,
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.ui.contexts.window,,,system)
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:08.559
+!MESSAGE Entering DelegatingStreamConnectionProvider()
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:08.567
+!MESSAGE DelegatingStreamConnectionProvider classloader = org.eclipse.osgi.internal.loader.EquinoxClassLoader@6ad2f160[org.springframework.tooling.boot.ls:1.28.0.202109130547(id=562)]
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:08.721
+!MESSAGE SpringBootLanguageServer exists!
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:10.105
+!MESSAGE Instantiating ReusableClasspathListenerHandler
+
+!ENTRY org.eclipse.egit.ui 2 0 2025-11-28 18:36:14.301
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\hp'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:31.712
+!MESSAGE Boot LS startup time from start to initialized: 22881ms
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.062
+!MESSAGE ClasspathListenerHandler addClasspathListener sts4.classpath.lGoKSPEsisBatched = true
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.141
+!MESSAGE Setting up ClasspathListenerManager
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.146
+!MESSAGE Scheduling initial event for all projects ...
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.150
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.152
+!MESSAGE Scheduling initial event for all projects DONE
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.154
+!MESSAGE ClasspathListenerHandler addClasspathListener sts4.classpath.lGoKSPEs => OK
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.158
+!MESSAGE classpath=2 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.161
+!MESSAGE buffering callback sts4.classpath.lGoKSPEs Scenario_based_problem false 2
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.163
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.169
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.172
+!MESSAGE buffering callback sts4.classpath.lGoKSPEs AshokITJava8 false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.175
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.177
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.180
+!MESSAGE buffering callback sts4.classpath.lGoKSPEs AshokITStream false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.182
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.185
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.187
+!MESSAGE buffering callback sts4.classpath.lGoKSPEs CodeDecode false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.189
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.193
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.195
+!MESSAGE buffering callback sts4.classpath.lGoKSPEs CodingInterview false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.196
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.201
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.204
+!MESSAGE buffering callback sts4.classpath.lGoKSPEs CollectorsUseCases false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.206
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.209
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.212
+!MESSAGE buffering callback sts4.classpath.lGoKSPEs CoreJavaTopics false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.216
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.220
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.222
+!MESSAGE buffering callback sts4.classpath.lGoKSPEs DebuggingPractice false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.225
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.227
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.229
+!MESSAGE buffering callback sts4.classpath.lGoKSPEs DrunkenEngineer false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.230
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.234
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.237
+!MESSAGE buffering callback sts4.classpath.lGoKSPEs DuplicateIntegerPrint false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.238
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.240
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.244
+!MESSAGE buffering callback sts4.classpath.lGoKSPEs FindDuplicates false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.245
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.247
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.250
+!MESSAGE buffering callback sts4.classpath.lGoKSPEs Immutable-UseCases false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.252
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.253
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.256
+!MESSAGE buffering callback sts4.classpath.lGoKSPEs InterviewPrograms false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.259
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.261
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.263
+!MESSAGE buffering callback sts4.classpath.lGoKSPEs Java8Stream false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.264
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.269
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.271
+!MESSAGE buffering callback sts4.classpath.lGoKSPEs Java8UseCases false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.273
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.277
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.279
+!MESSAGE buffering callback sts4.classpath.lGoKSPEs JavaCoffee false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.284
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.287
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.290
+!MESSAGE buffering callback sts4.classpath.lGoKSPEs JavaConceptOfTheDay false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.291
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.293
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.297
+!MESSAGE buffering callback sts4.classpath.lGoKSPEs JavaTeschie false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.298
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.301
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.303
+!MESSAGE buffering callback sts4.classpath.lGoKSPEs NemadRoshanGithub false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.305
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.306
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.309
+!MESSAGE buffering callback sts4.classpath.lGoKSPEs NotePrograms false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.311
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.313
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.317
+!MESSAGE buffering callback sts4.classpath.lGoKSPEs TelegramPrograms false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.318
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.320
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.322
+!MESSAGE buffering callback sts4.classpath.lGoKSPEs technoUpdate false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:35.325
+!MESSAGE executing callback sts4.classpath.lGoKSPEs 22 batched events
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:36:37.325
+!MESSAGE executing callback sts4.classpath.lGoKSPEs SUCCESS [done]
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:18.074
+!MESSAGE ClasspathListenerHandler removeClasspathListener sts4.classpath.lGoKSPEs
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:18.074
+!MESSAGE unsubscribing from classpath changes: sts4.classpath.lGoKSPEs
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:18.075
+!MESSAGE subsribers = {}
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:18.165
+!MESSAGE ClasspathListenerHandler removeClasspathListener sts4.classpath.lGoKSPEs => OK
+
+!ENTRY org.eclipse.ui 2 2 2025-11-28 18:37:21.052
+!MESSAGE Invalid property category path: org.springframework.ide.eclipse.beans.ui.properties.ProjectPropertyPage (bundle: org.springframework.ide.eclipse.xml.namespaces, propertyPage: org.springframework.ide.eclipse.beans.ui.namespaces.projectPropertyPage)
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:37.638
+!MESSAGE Entering DelegatingStreamConnectionProvider()
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:37.639
+!MESSAGE DelegatingStreamConnectionProvider classloader = org.eclipse.osgi.internal.loader.EquinoxClassLoader@6ad2f160[org.springframework.tooling.boot.ls:1.28.0.202109130547(id=562)]
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:37.639
+!MESSAGE SpringBootLanguageServer exists!
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:40.932
+!MESSAGE Boot LS startup time from start to initialized: 3292ms
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.050
+!MESSAGE ClasspathListenerHandler addClasspathListener sts4.classpath.qFERTcDmisBatched = true
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.051
+!MESSAGE Setting up ClasspathListenerManager
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.052
+!MESSAGE Scheduling initial event for all projects ...
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.053
+!MESSAGE Scheduling initial event for all projects DONE
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.053
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.054
+!MESSAGE ClasspathListenerHandler addClasspathListener sts4.classpath.qFERTcDm => OK
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.054
+!MESSAGE classpath=2 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.055
+!MESSAGE buffering callback sts4.classpath.qFERTcDm Scenario_based_problem false 2
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.056
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.058
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.059
+!MESSAGE buffering callback sts4.classpath.qFERTcDm AshokITJava8 false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.060
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.061
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.063
+!MESSAGE buffering callback sts4.classpath.qFERTcDm AshokITStream false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.063
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.064
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.065
+!MESSAGE buffering callback sts4.classpath.qFERTcDm CodeDecode false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.066
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.068
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.069
+!MESSAGE buffering callback sts4.classpath.qFERTcDm CodingInterview false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.070
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.072
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.074
+!MESSAGE buffering callback sts4.classpath.qFERTcDm CollectorsUseCases false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.074
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.076
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.077
+!MESSAGE buffering callback sts4.classpath.qFERTcDm CoreJavaTopics false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.078
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.079
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.080
+!MESSAGE buffering callback sts4.classpath.qFERTcDm DebuggingPractice false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.081
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.082
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.083
+!MESSAGE buffering callback sts4.classpath.qFERTcDm DrunkenEngineer false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.084
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.085
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.088
+!MESSAGE buffering callback sts4.classpath.qFERTcDm DuplicateIntegerPrint false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.089
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.091
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.092
+!MESSAGE buffering callback sts4.classpath.qFERTcDm FindDuplicates false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.093
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.095
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.096
+!MESSAGE buffering callback sts4.classpath.qFERTcDm Immutable-UseCases false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.097
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.098
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.100
+!MESSAGE buffering callback sts4.classpath.qFERTcDm InterviewPrograms false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.100
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.101
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.103
+!MESSAGE buffering callback sts4.classpath.qFERTcDm Java8Stream false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.104
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.106
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.108
+!MESSAGE buffering callback sts4.classpath.qFERTcDm Java8UseCases false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.108
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.110
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.111
+!MESSAGE buffering callback sts4.classpath.qFERTcDm JavaCoffee false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.112
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.113
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.115
+!MESSAGE buffering callback sts4.classpath.qFERTcDm JavaConceptOfTheDay false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.116
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.117
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.120
+!MESSAGE buffering callback sts4.classpath.qFERTcDm JavaTeschie false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.121
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.122
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.124
+!MESSAGE buffering callback sts4.classpath.qFERTcDm NemadRoshanGithub false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.125
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.126
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.128
+!MESSAGE buffering callback sts4.classpath.qFERTcDm NotePrograms false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.128
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.129
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.130
+!MESSAGE buffering callback sts4.classpath.qFERTcDm TelegramPrograms false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.131
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.132
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.133
+!MESSAGE buffering callback sts4.classpath.qFERTcDm technoUpdate false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.134
+!MESSAGE executing callback sts4.classpath.qFERTcDm 22 batched events
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-11-28 18:37:41.651
+!MESSAGE executing callback sts4.classpath.qFERTcDm SUCCESS [done]
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-02 08:58:17.497
+!MESSAGE ClasspathListenerHandler removeClasspathListener sts4.classpath.qFERTcDm
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-02 08:58:17.536
+!MESSAGE unsubscribing from classpath changes: sts4.classpath.qFERTcDm
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-02 08:58:17.537
+!MESSAGE subsribers = {}
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-02 08:58:17.537
+!MESSAGE ClasspathListenerHandler removeClasspathListener sts4.classpath.qFERTcDm => OK
+!SESSION 2025-12-04 13:13:36.302 -----------------------------------------------
+eclipse.buildId=4.12.0.202109130635
+java.version=16.0.2
+java.vendor=Oracle Corporation
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_IN
+Framework arguments:  -product org.springframework.boot.ide.branding.sts4
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.springframework.boot.ide.branding.sts4
+
+!ENTRY org.eclipse.jface 2 0 2025-12-04 13:14:19.623
+!MESSAGE Keybinding conflicts occurred.  They may interfere with normal accelerator operation.
+!SUBENTRY 1 org.eclipse.jface 2 0 2025-12-04 13:14:19.623
+!MESSAGE A conflict occurred for CTRL+SHIFT+T:
+Binding(CTRL+SHIFT+T,
+	ParameterizedCommand(Command(org.eclipse.jdt.ui.navigate.open.type,Open Type,
+		Open a type in a Java editor,
+		Category(org.eclipse.ui.category.navigate,Navigate,null,true),
+		org.eclipse.ui.internal.WorkbenchHandlerServiceHandler@7ee02968,
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.ui.contexts.window,,,system)
+Binding(CTRL+SHIFT+T,
+	ParameterizedCommand(Command(org.eclipse.lsp4e.symbolinworkspace,Go to Symbol in Workspace,
+		,
+		Category(org.eclipse.lsp4e.category,Language Servers,null,true),
+		org.eclipse.ui.internal.WorkbenchHandlerServiceHandler@4a773f08,
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.ui.contexts.window,,,system)
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:36.656
+!MESSAGE Entering DelegatingStreamConnectionProvider()
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:36.656
+!MESSAGE DelegatingStreamConnectionProvider classloader = org.eclipse.osgi.internal.loader.EquinoxClassLoader@64907e81[org.springframework.tooling.boot.ls:1.28.0.202109130547(id=562)]
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:36.671
+!MESSAGE SpringBootLanguageServer exists!
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:37.758
+!MESSAGE Instantiating ReusableClasspathListenerHandler
+
+!ENTRY org.eclipse.egit.ui 2 0 2025-12-04 13:14:41.721
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\hp'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:55.705
+!MESSAGE Boot LS startup time from start to initialized: 18913ms
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.869
+!MESSAGE ClasspathListenerHandler addClasspathListener sts4.classpath.ASMprcjgisBatched = true
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.887
+!MESSAGE Setting up ClasspathListenerManager
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.891
+!MESSAGE Scheduling initial event for all projects ...
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.893
+!MESSAGE Scheduling initial event for all projects DONE
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.893
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.894
+!MESSAGE ClasspathListenerHandler addClasspathListener sts4.classpath.ASMprcjg => OK
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.900
+!MESSAGE classpath=2 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.901
+!MESSAGE buffering callback sts4.classpath.ASMprcjg Scenario_based_problem false 2
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.902
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.905
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.907
+!MESSAGE buffering callback sts4.classpath.ASMprcjg AshokITJava8 false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.909
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.937
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.939
+!MESSAGE buffering callback sts4.classpath.ASMprcjg AshokITStream false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.940
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.942
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.945
+!MESSAGE buffering callback sts4.classpath.ASMprcjg CodeDecode false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.946
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.948
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.951
+!MESSAGE buffering callback sts4.classpath.ASMprcjg CodingInterview false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.952
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.954
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.957
+!MESSAGE buffering callback sts4.classpath.ASMprcjg CollectorsUseCases false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.958
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.960
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.963
+!MESSAGE buffering callback sts4.classpath.ASMprcjg CoreJavaTopics false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.965
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.968
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.971
+!MESSAGE buffering callback sts4.classpath.ASMprcjg DebuggingPractice false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.973
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.975
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.977
+!MESSAGE buffering callback sts4.classpath.ASMprcjg DrunkenEngineer false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.978
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.980
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.983
+!MESSAGE buffering callback sts4.classpath.ASMprcjg DuplicateIntegerPrint false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.984
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.986
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.989
+!MESSAGE buffering callback sts4.classpath.ASMprcjg FindDuplicates false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.990
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.993
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.996
+!MESSAGE buffering callback sts4.classpath.ASMprcjg Immutable-UseCases false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.997
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:58.999
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:59.001
+!MESSAGE buffering callback sts4.classpath.ASMprcjg InterviewPrograms false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:59.002
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:59.004
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:59.007
+!MESSAGE buffering callback sts4.classpath.ASMprcjg Java8Stream false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:59.009
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:59.011
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:59.013
+!MESSAGE buffering callback sts4.classpath.ASMprcjg Java8UseCases false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:59.015
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:59.018
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:59.020
+!MESSAGE buffering callback sts4.classpath.ASMprcjg JavaCoffee false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:59.021
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:59.023
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:59.025
+!MESSAGE buffering callback sts4.classpath.ASMprcjg JavaConceptOfTheDay false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:59.027
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:59.028
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:59.031
+!MESSAGE buffering callback sts4.classpath.ASMprcjg JavaTeschie false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:59.032
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:59.034
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:59.037
+!MESSAGE buffering callback sts4.classpath.ASMprcjg NemadRoshanGithub false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:59.038
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:59.040
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:59.044
+!MESSAGE buffering callback sts4.classpath.ASMprcjg NotePrograms false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:59.045
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:59.047
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:59.050
+!MESSAGE buffering callback sts4.classpath.ASMprcjg TelegramPrograms false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:59.052
+!MESSAGE exists = true open = true => deleted = false
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:59.054
+!MESSAGE classpath=19 entries
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:59.060
+!MESSAGE buffering callback sts4.classpath.ASMprcjg technoUpdate false 19
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:14:59.061
+!MESSAGE executing callback sts4.classpath.ASMprcjg 22 batched events
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-12-04 13:15:01.088
+!MESSAGE executing callback sts4.classpath.ASMprcjg FAILED
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 4 0 2025-12-04 13:15:01.089
+!MESSAGE 
+!STACK 0
+java.util.concurrent.TimeoutException
+	at java.base/java.util.concurrent.CompletableFuture.timedGet(CompletableFuture.java:1956)
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2091)
+	at org.springframework.tooling.ls.eclipse.commons.LSP4ECommandExecutor.executeClientCommand(LSP4ECommandExecutor.java:37)
+	at org.springframework.tooling.jdt.ls.commons.classpath.SendClasspathNotificationsJob.flush(SendClasspathNotificationsJob.java:178)
+	at org.springframework.tooling.jdt.ls.commons.classpath.SendClasspathNotificationsJob.run(SendClasspathNotificationsJob.java:149)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY org.eclipse.ui 2 2 2025-12-04 13:15:31.848
+!MESSAGE Invalid property category path: org.springframework.ide.eclipse.beans.ui.properties.ProjectPropertyPage (bundle: org.springframework.ide.eclipse.xml.namespaces, propertyPage: org.springframework.ide.eclipse.beans.ui.namespaces.projectPropertyPage)
