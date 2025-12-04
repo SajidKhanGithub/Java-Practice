@@ -1,0 +1,8 @@
+//com.springsource.config.ui.prefs.activePageIndex\:/IOCProj01-SpringBeanBasics/src/com/nt/cfgs/applicationContext.xml=<?xml version\="1.0" encoding\="UTF-8"?>\r\n<activePage index\="0"/>
+//com.springsource.config.ui.prefs.activePageIndex\:/IOCProj03-SetterInjection/src/com/nt/cfgs/applicationContext.xml=<?xml version\="1.0" encoding\="UTF-8"?>\r\n<activePage index\="0"/>
+//com.springsource.config.ui.prefs.activePageIndex\:/IOCProj04-ConstructorInjection/src/com/nt/cfgs/applicationContext.xml=<?xml version\="1.0" encoding\="UTF-8"?>\r\n<activePage index\="0"/>
+//com.springsource.config.ui.prefs.activePageIndex\:/IOCProj04-ConstructorInjection2/src/com/nt/cfgs/applicationContext.xml=<?xml version\="1.0" encoding\="UTF-8"?>\r\n<activePage index\="0"/>
+//com.springsource.config.ui.prefs.activePageIndex\:/IOCProj22-StrategyDP-Spring-Autowiring/src/com/nt/cfgs/applicationContext.xml=<?xml version\="1.0" encoding\="UTF-8"?>\r\n<activePage index\="0"/>
+//com.springsource.config.ui.prefs.activePageIndex\:/IOCProj28Anno-RequiredAnnotation/src/main/java/com/nt/cfgs/applicationContext.xml=<?xml version\="1.0" encoding\="UTF-8"?>\r\n<activePage index\="0"/>
+//com.springsource.config.ui.prefs.activePageIndex\:/IOCProj29Anno-AutowiredAnnotation/src/main/java/com/nt/cfgs/applicationContext.xml=<?xml version\="1.0" encoding\="UTF-8"?>\r\n<activePage index\="0"/>
+eclipse.preferences.version=1

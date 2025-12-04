@@ -1,0 +1,12 @@
+127.0.0.1 - - [08/Jan/2020:17:40:29 +0530] "GET / HTTP/1.1" 404 709
+0:0:0:0:0:0:0:1 - - [08/Jan/2020:17:40:30 +0530] "GET /FormValidation/ HTTP/1.1" 200 437
+0:0:0:0:0:0:0:1 - - [08/Jan/2020:17:40:30 +0530] "GET /FormValidation/validation.js HTTP/1.1" 200 1035
+0:0:0:0:0:0:0:1 - - [08/Jan/2020:17:42:24 +0530] "GET /FormValidation/ HTTP/1.1" 200 438
+0:0:0:0:0:0:0:1 - - [08/Jan/2020:17:42:24 +0530] "GET /FormValidation/validation.js HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [08/Jan/2020:17:42:39 +0530] "GET /FormValidation/voteurl?pname=sfgdgd&page=32&vflag=yes HTTP/1.1" 200 71
+0:0:0:0:0:0:0:1 - - [08/Jan/2020:17:42:45 +0530] "GET /FormValidation/voteurl?pname=sfgdgd&page=32&vflag=yes HTTP/1.1" 200 71
+0:0:0:0:0:0:0:1 - - [08/Jan/2020:17:42:58 +0530] "GET /FormValidation/voteurl?pname=sdfgh&page=13&vflag=yes HTTP/1.1" 200 72
+0:0:0:0:0:0:0:1 - - [08/Jan/2020:17:43:11 +0530] "GET /FormValidation/voteurl?pname=&page=13&vflag=yes HTTP/1.1" 200 67
+0:0:0:0:0:0:0:1 - - [08/Jan/2020:17:43:27 +0530] "GET /FormValidation/voteurl?pname=&page=&vflag=yes HTTP/1.1" 500 1351
+0:0:0:0:0:0:0:1 - - [08/Jan/2020:17:44:08 +0530] "GET /FormValidation/voteurl?pname=ryu&page=gfd&vflag=yes HTTP/1.1" 500 1357
+0:0:0:0:0:0:0:1 - - [08/Jan/2020:17:46:04 +0530] "GET /FormValidation/voteurl?pname=ryu&page=gfd&vflag=yes HTTP/1.1" 500 1357

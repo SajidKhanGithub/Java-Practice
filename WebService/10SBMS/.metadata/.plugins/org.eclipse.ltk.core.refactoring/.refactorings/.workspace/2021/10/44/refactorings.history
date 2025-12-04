@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Delete resource &apos;51-SBMS-Eureka-Client-Two&apos;" deleteContents="true" description="Delete resource &apos;51-SBMS-Eureka-Client-Two&apos;" element1="/51-SBMS-Eureka-Client-Two" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1635518881080"/>
+</session>

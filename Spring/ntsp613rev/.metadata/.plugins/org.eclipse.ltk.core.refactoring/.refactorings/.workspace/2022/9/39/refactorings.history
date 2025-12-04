@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;IOCProjAnno-AutowiredAnnotation&apos; to &apos;IOCProj29Anno-AutowiredAnnotation&apos;" description="Rename resource &apos;IOCProjAnno-AutowiredAnnotation&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/IOCProjAnno-AutowiredAnnotation" name="IOCProj29Anno-AutowiredAnnotation" stamp="1663615409954" updateReferences="true"/>
+</session>

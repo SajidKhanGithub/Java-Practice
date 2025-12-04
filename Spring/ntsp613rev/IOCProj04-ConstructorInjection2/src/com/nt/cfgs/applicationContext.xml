@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans https://www.springframework.org/schema/beans/spring-beans-4.3.xsd">
+
+	<!-- cfg java.util.Date as spring bean (dependent class) -->
+	<bean id="dt" class="java.util.Date" />
+
+	<!-- <bean id="dt1" class="java.util.Date">
+		<property name="year" value="110" />takes 1900+110=2010
+		<property name="month" value="4" />0 - 11
+		<property name="date" value="21" />1-31
+	</bean> -->
+	
+	<bean id="dt1" class="java.util.Date">
+		<!-- <constructor-arg name="year" value="115" />
+		<constructor-arg name="month" value="3" />
+		<constructor-arg name="date" value="12" /> -->
+		<property name="year" value="119"/>
+	</bean>
+
+	<!-- cfg WishMessageGenerator as spring bean (target class) -->
+	<bean id="wmg" class="com.nt.beans.WishMessageGenerator">
+
+		<!-- Enabling constructor injection having "dt" bean id based java.util.Date 
+			class obj as the dependent -->
+		<property name="date" ref="dt1" />
+		<constructor-arg name="date" ref="dt" />
+	</bean>
+</beans>

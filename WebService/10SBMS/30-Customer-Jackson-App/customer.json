@@ -1,0 +1,17 @@
+{
+	"policy": {
+		"policyName": "Jeevan Anannd",
+		"startDate": "20-May-2010",
+		"endDate": "20-May-2020",
+		"premiumAmt": 50000.0
+	},
+	"address": {
+		"city": "BDK",
+		"state": "Odisha",
+		"country": "India"
+	},
+	"cid": 101,
+	"cname": "Ramesh",
+	"cemail": "ramesh@gmail.com",
+	"cage": 25
+}

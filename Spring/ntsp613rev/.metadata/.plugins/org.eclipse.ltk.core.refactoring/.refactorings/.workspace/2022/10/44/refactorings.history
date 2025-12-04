@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;IOCProj02-spring&apos; to &apos;IOCProj2&apos;" description="Rename resource &apos;IOCProj02-spring&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/IOCProj02-spring" name="IOCProj2" stamp="1666591658863" updateReferences="true"/>
+</session>

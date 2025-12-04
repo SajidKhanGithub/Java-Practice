@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;SBDataJpaProj05-finderMethods-Projections&apos; to &apos;SBDataJpaProj05-finderMethods-StaticProjections&apos;" description="Rename resource &apos;SBDataJpaProj05-finderMethods-Projections&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/SBDataJpaProj05-finderMethods-Projections" name="SBDataJpaProj05-finderMethods-StaticProjections" stamp="1695567185130" updateReferences="true"/>
+</session>

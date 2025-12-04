@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;HtSComm2&apos; to &apos;voterApp&apos;" description="Rename resource &apos;HtSComm2&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/HtSComm2" name="voterApp" stamp="1577355761119" updateReferences="true"/>
+</session>

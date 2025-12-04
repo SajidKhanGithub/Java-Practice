@@ -1,0 +1,13 @@
+INDEX VERSION 1.131
+E:\Workspaces\Spring\ntsp613\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1553445023.index
+\MVCProj02-CountriesApp-XmlDriven\src\main\java
+E:\Workspaces\Spring\ntsp613\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2270698380.index
+\MVCProj01-FirstApp-XmlCfgs\src\main\java
+E:\Workspaces\Spring\ntsp613\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\3199831780.index
+\MVCProj02-CountriesApp-XmlDriven\src\main\java
+E:\Workspaces\Spring\ntsp613\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1593405068.index
+\MVCProj01-FirstApp-XmlCfgs\src\main\java
+E:\Workspaces\Spring\ntsp613\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\3926119586.index
+\MVCProj10Anno-LayeredApp-Registration\src\main\java
+E:\Workspaces\Spring\ntsp613\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\192730209.index
+\MVCProj02-CountriesApp-XmlDriven\src\main\java

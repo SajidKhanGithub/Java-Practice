@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+<script language="javascript" src="validation.js">
+</script>
+</head>
+<form action="voteurl" onsubmit="return validate(this)">
+Person Name:<input type="text" name="pname"/><span id="nameErr"></span><br>
+Person Age:<input type="text" name="page"/><span id="ageErr"></span><br>
+<input type="hidden" value="no" name="vflag"/><br>
+<input type="submit" value="check Voting Eligibility">
+</form>
+</html>

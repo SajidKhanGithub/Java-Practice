@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;One_To_One_App&apos; to &apos;01-One_To_One_App&apos;" description="Rename resource &apos;One_To_One_App&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/One_To_One_App" name="01-One_To_One_App" stamp="1685618183337" updateReferences="true"/>
+</session>

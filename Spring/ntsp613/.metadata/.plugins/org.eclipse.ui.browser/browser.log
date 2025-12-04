@@ -1,0 +1,11 @@
+
+Jul 15, 2021 15:58:11.88 NEW SESSION
+Jul 15, 2021 15:58:11.88 [7912:11708:0715/155811.877:ERROR:data_store_impl.cc(131)] Failed to open Data Reduction Proxy DB: 3
+Jul 15, 2021 15:58:11.88 [7912:2692:0715/155811.879:ERROR:device_event_log_impl.cc(214)] [15:58:11.879] USB: usb_device_handle_win.cc:1058 Failed to read descriptor from node connection: A device attached to the system is not functioning. (0x1F)
+
+May 11, 2023 15:34:53.21 NEW SESSION
+May 11, 2023 15:34:53.21 [2352:11412:0511/153453.206:ERROR:device_event_log_impl.cc(222)] [15:34:53.206] USB: usb_device_handle_win.cc:1046 Failed to read descriptor from node connection: A device attached to the system is not functioning. (0x1F)
+May 11, 2023 15:34:54.47 INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+May 11, 2023 18:15:05.43 [14476:1688:0511/181505.431:ERROR:device_event_log_impl.cc(222)] [18:15:05.431] USB: usb_device_handle_win.cc:1046 Failed to read descriptor from node connection: A device attached to the system is not functioning. (0x1F)
+May 11, 2023 18:15:05.46 [14476:804:0511/181505.462:ERROR:connection_factory_impl.cc(429)] Failed to connect to MCS endpoint with error -105
+May 11, 2023 18:15:05.81 INFO: Created TensorFlow Lite XNNPACK delegate for CPU.

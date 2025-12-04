@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Delete resource &apos;IOCProj22-StrategyDP-Spring-Autowiring&apos;" deleteContents="true" description="Delete resource &apos;IOCProj22-StrategyDP-Spring-Autowiring&apos;" element1="/IOCProj22-StrategyDP-Spring-Autowiring" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1679572968858"/>
+</session>

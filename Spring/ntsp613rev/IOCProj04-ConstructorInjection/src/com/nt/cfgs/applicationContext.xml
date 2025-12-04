@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans https://www.springframework.org/schema/beans/spring-beans-4.3.xsd">
+
+	<!-- cfg java.util.Date as spring bean (dependent class) -->
+	<bean id="dt" class="java.util.Date" />
+
+	<!-- cfg WishMessageGenerator as spring bean (target class) -->
+	<bean id="wmg" class="com.nt.beans.WishMessageGenerator">
+
+		<!-- Enabling constructor injection having "dt" bean id based java.util.Date 
+			class obj as the dependent -->
+		<constructor-arg name="date" ref="dt" />
+	</bean>
+</beans>

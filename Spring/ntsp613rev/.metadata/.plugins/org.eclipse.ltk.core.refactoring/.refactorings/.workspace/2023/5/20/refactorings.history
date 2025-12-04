@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Delete resource &apos;SBDataJpaProj02-PagingAndSortingRepo&apos;" deleteContents="true" description="Delete resource &apos;SBDataJpaProj02-PagingAndSortingRepo&apos;" element1="/SBDataJpaProj02-PagingAndSortingRepo" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1684567888242"/>
+</session>

@@ -1,0 +1,8 @@
+127.0.0.1 - - [17/Nov/2020:20:10:44 +0530] "GET / HTTP/1.1" 404 709
+0:0:0:0:0:0:0:1 - - [17/Nov/2020:20:10:46 +0530] "GET /FormValidation/voteurl HTTP/1.1" 500 1092
+127.0.0.1 - - [17/Nov/2020:20:13:25 +0530] "GET / HTTP/1.1" 404 709
+0:0:0:0:0:0:0:1 - - [17/Nov/2020:20:13:26 +0530] "GET /HtmltoServletComm/wishurl HTTP/1.1" 200 88
+0:0:0:0:0:0:0:1 - - [17/Nov/2020:20:13:31 +0530] "GET /HtmltoServletComm/page.html HTTP/1.1" 200 246
+0:0:0:0:0:0:0:1 - - [17/Nov/2020:20:13:43 +0530] "GET /HtmltoServletComm/wishurl HTTP/1.1" 200 88
+127.0.0.1 - - [17/Nov/2020:20:15:04 +0530] "GET / HTTP/1.1" 404 709
+0:0:0:0:0:0:0:1 - - [17/Nov/2020:20:15:05 +0530] "GET /DBServlet/dburl HTTP/1.1" 200 -

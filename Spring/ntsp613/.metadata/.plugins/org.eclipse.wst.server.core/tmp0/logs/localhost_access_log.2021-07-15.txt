@@ -1,0 +1,10 @@
+127.0.0.1 - - [15/Jul/2021:15:56:06 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [15/Jul/2021:15:56:09 +0530] "GET /MVCProj02-CountriesApp-XmlDriven/ HTTP/1.1" 200 192
+0:0:0:0:0:0:0:1 - - [15/Jul/2021:15:56:12 +0530] "GET /MVCProj02-CountriesApp-XmlDriven/list_countries.do HTTP/1.1" 200 29526
+127.0.0.1 - - [15/Jul/2021:15:56:56 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [15/Jul/2021:15:56:57 +0530] "GET /MVCProj02-CountriesApp-XmlDriven/ HTTP/1.1" 200 192
+0:0:0:0:0:0:0:1 - - [15/Jul/2021:15:56:57 +0530] "GET /favicon.ico HTTP/1.1" 404 762
+0:0:0:0:0:0:0:1 - - [15/Jul/2021:15:57:00 +0530] "GET /MVCProj02-CountriesApp-XmlDriven/list_countries.do HTTP/1.1" 200 29526
+127.0.0.1 - - [15/Jul/2021:15:58:06 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [15/Jul/2021:15:58:11 +0530] "GET /MVCProj01-FirstApp-XmlCfgs/ HTTP/1.1" 200 140
+0:0:0:0:0:0:0:1 - - [15/Jul/2021:15:58:11 +0530] "GET /favicon.ico HTTP/1.1" 404 762
