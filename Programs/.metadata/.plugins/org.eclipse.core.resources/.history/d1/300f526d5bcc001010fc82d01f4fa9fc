@@ -1,0 +1,10 @@
+package in.java;
+
+public class EmployeeHike {
+	private int id;
+    private String name;
+    private double salary;
+    private int rating;
+
+}
+

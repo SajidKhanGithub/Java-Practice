@@ -1,0 +1,6 @@
+
+public class Employee {
+	int e_id;
+    int manager_id;
+    String designation;
+}
